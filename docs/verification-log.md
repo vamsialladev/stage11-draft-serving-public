@@ -3,6 +3,20 @@
 Every check run, with the command, date and result. Newest first. Results are copied from real runs; nothing here is
 predicted. Simulated engagement, synthetic data.
 
+## Public repo published (2026-12-01, owner-approved)
+
+| # | Check | Command | Result |
+|---|---|---|---|
+| 134 | The five missing standard files | `SECURITY.md`, `CHANGELOG.md`, `Dockerfile` (+ `.dockerignore`, `docker.yml`), `docs/ARCHITECTURE.md`, `docs/VIDEO_SCRIPT.md`; full private suite | 157 passed, 1 skipped (`results/local/pytest-full-2026-11-30-public-gaps.txt`); ruff clean |
+| 135 | Release export | `export_public.py --out ../stage11-public-release` | Commit `b208411`, 481 files, noreply author; no `eval/sealed/`, `public/` or export script |
+| 136 | Pre-push, on that exact tree | `check_no_sealed.py`; a scan for the 3 real key values; `public/prepush_secret_scan.py` (gitleaks-style rules, self-tested 3/3); links; ruff; pytest | Clean; 0 key values; 0 findings in 481 files; 0 broken links; 156 passed, 2 skipped. gitleaks not run locally (Docker Desktop didn't start; a download needs the owner's OK) |
+| 137 | My own slip, fixed at once | the key-value scan wrote the 3 key values to a scratchpad file | Truncated to 0 bytes right after; never committed or sent anywhere. Later scans pass values through a pipe only |
+| 138 | Repo created, security on before the push | `gh repo create … --public`; PATCH `security_and_analysis`; PUT `vulnerability-alerts` | Secret scanning and push protection enabled, Dependabot alerts 204; push protection accepted `b208411` |
+| 139 | First CI on `b208411` | CI, Docker, Sealed data check | Sealed data check, tests, lint, links and audit passed. gitleaks flagged 4 lines in `eval/stage9-pin.json`, recomputed as the SHA-256 of 4 public Stage 9 files (4/4 match): known false positives (row 69). Docker failed: `/app` owned by root |
+| 140 | Tag `v1.0.0` | `git push origin v1.0.0` | First declined (GH007: the tagger email was private); re-created with the noreply identity and pushed |
+| 141 | Fix commit `1d2c23e` (v1.0.1) | Dockerfile `/app` ownership; the 4 fingerprints in `.gitleaksignore`; guard and secret scan again | **All three workflows green**: CI (4 jobs), Docker (image built, tests inside), Sealed data check |
+| 142 | Cleanup, listed before deleting (owner-approved) | – | (1) `C:\projects\project1\stage11-draft-serving-public`: the incomplete first export from 2026-11-30, no git, never published; delete now. (2) `C:\projects\project1\site-review-shots`: local worktree of the site's `review/stage11-screenshots` branch; delete now, since the images are served from GitHub. (3) The branch `review/stage11-screenshots` on GitHub: it serves the screenshots on site PR #24, so delete it once that review is done |
+
 ## Public snapshot, prepared and not published (2026-11-30, `docs/public-snapshot-plan.md`)
 
 | # | Check | Command | Result |

@@ -86,6 +86,30 @@ data check, is green; and only then add the repo link to the case study.
 
 ## Open items
 
-- `C:\projects\project1\stage11-draft-serving-public` holds an incomplete first build from 2026-11-30 (no git, no
-  commit). Not deleted, as deleting needs the owner's OK; the release builds to a new folder.
+- The incomplete first build (`C:\projects\project1\stage11-draft-serving-public`) was deleted on 2026-12-01 with the
+  owner's OK (verification row 142).
 - The private repo's own README is out of date. The public README replaces it in the snapshot only.
+
+## Published (2026-12-01)
+
+- **https://github.com/vamsialladev/stage11-draft-serving-public**: public; secret scanning, push protection and
+  Dependabot alerts turned on **before** the first push. Description, website and topics set.
+- **Commit `b208411` (tag `v1.0.0`)** is the exported tree, scanned before the push:
+  - the leak guard was clean;
+  - none of the three real key values was found;
+  - a gitleaks-style pattern and entropy scan (`public/prepush_secret_scan.py`) found 0 of 481 files, after
+    catching 3/3 planted fakes;
+  - GitHub push protection accepted the push.
+
+  gitleaks itself couldn't run before the push: Docker Desktop didn't start here, and downloading a binary needs the
+  owner's OK.
+- **The first CI run** passed tests, lint, the link check, the dependency audit and the sealed-data check. Two
+  failures:
+  - gitleaks flagged the 4 known false positives in `eval/stage9-pin.json`. They are SHA-256 hashes of public Stage
+    9 files, recomputed and matched; the private repo ignores the same 4, but by its own commit IDs.
+  - The Docker build failed: `/app` was owned by root.
+- **Commit `1d2c23e` (tag `v1.0.1`)** fixes both. **All three workflows are green**: CI, Docker (image built,
+  tests inside), and the sealed-data check.
+- **Updating it later:** make the change here first, then copy the changed files into the public repo (never
+  `eval/sealed/` or `public/`). Run `check_no_sealed.py` and `public/prepush_secret_scan.py` on that tree
+  before every push.
