@@ -1,0 +1,42 @@
+{
+ "arm": "C",
+ "arm_frozen": false,
+ "cap_warning": false,
+ "cases": 3,
+ "dataset": "s9v1",
+ "finished_at_utc": "2026-11-29T12:42:56.654Z",
+ "interrupted": false,
+ "keeps_ai_text": true,
+ "kind": "live",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor.",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 7.3,
+   "p95_ms": 9.4
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 7.4,
+   "p95_ms": 22.1
+  }
+ },
+ "mode": "sequential",
+ "model_calls_billed": 0,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "planned_cases": 3,
+ "profile": "base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)",
+ "run_id": "dryrun-c-llama-cpu-2",
+ "run_number": 1,
+ "runtime": "LIVE ARM C config 1: local/qwen2.5-1.5b-instruct-q4km (self-hosted, OpenAI-compatible)",
+ "simulated": false,
+ "simulated_delay_median_s": null,
+ "spend_usd": 0.0,
+ "split": "dev",
+ "stage11_commit": "335c480fbb9e4a2f43b824da896bfcb5c0eeb6bc",
+ "stage11_tree_clean": false,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-29T12:41:08.962Z",
+ "time_scale": 1.0
+}

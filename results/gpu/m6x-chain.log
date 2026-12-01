@@ -1,0 +1,6 @@
+22:48:05 up m6x-l40s-s1 on NVIDIA L40S, max 6.5 h
+up m6x-l40s-s1: pod se1qlu05yj2rhg (NVIDIA L40S, SECURE, $1.09/h), deadline 2026-11-30T05:18:10+00:00
+S11_ARMC_BASE_URL=https://se1qlu05yj2rhg-8000.proxy.runpod.net
+ready m6x-l40s-s1 at 2026-11-29T22:50:07+00:00 (attempt 7)
+without the key: HTTP 401 (expected 401)
+22:50:07 start raw load

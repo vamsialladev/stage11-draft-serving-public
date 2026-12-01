@@ -1,0 +1,108 @@
+{
+ "arm": "A",
+ "arm_frozen": true,
+ "cap_warning": false,
+ "dataset": "sealed",
+ "finished_at_utc": "2026-11-28T18:01:41.357Z",
+ "harness_note": "steps above the limit aren't run: with more busy worker processes than cores, the machine is what's measured (the mock customer API is CPU-bound)",
+ "harness_worker_limit": 6,
+ "interrupted": false,
+ "kind": "live",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor.",
+ "mode": "sweep",
+ "model_calls_billed": 112,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "profile": "capacity_sweep",
+ "run_id": "live-a-sweep-1",
+ "runtime": "LIVE claude-haiku-5-5",
+ "simulated": false,
+ "simulated_delay_median_s": null,
+ "spend_usd": 0.051993,
+ "split": "heldout",
+ "stage11_commit": "f29af4114b1e656b1277fb9b78255f94dc2c3772",
+ "stage11_tree_clean": true,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-28T17:58:17.115Z",
+ "steps": [
+  {
+   "concurrency": 1,
+   "errors": [],
+   "harness_bound": false,
+   "machine_probe": {
+    "after": {
+     "calls": 30,
+     "p50_ms": 6.7,
+     "p95_ms": 7.5
+    },
+    "before": {
+     "calls": 30,
+     "p50_ms": 6.8,
+     "p95_ms": 8.7
+    }
+   },
+   "planned": 10,
+   "release_skew_ms": [
+    0.09
+   ],
+   "retrieval_ms_per_call_p50": 8.6,
+   "sent": 10,
+   "worker_tracebacks": []
+  },
+  {
+   "concurrency": 2,
+   "errors": [],
+   "harness_bound": false,
+   "machine_probe": {
+    "after": {
+     "calls": 30,
+     "p50_ms": 6.7,
+     "p95_ms": 7.8
+    },
+    "before": {
+     "calls": 30,
+     "p50_ms": 7.7,
+     "p95_ms": 9.7
+    }
+   },
+   "planned": 10,
+   "release_skew_ms": [
+    0.09,
+    0.12
+   ],
+   "retrieval_ms_per_call_p50": 9.7,
+   "sent": 10,
+   "worker_tracebacks": []
+  },
+  {
+   "concurrency": 4,
+   "errors": [],
+   "harness_bound": false,
+   "machine_probe": {
+    "after": {
+     "calls": 30,
+     "p50_ms": 6.8,
+     "p95_ms": 8.2
+    },
+    "before": {
+     "calls": 30,
+     "p50_ms": 6.6,
+     "p95_ms": 8.3
+    }
+   },
+   "planned": 12,
+   "release_skew_ms": [
+    0.17,
+    0.11,
+    0.14,
+    0.22
+   ],
+   "retrieval_ms_per_call_p50": 11.4,
+   "sent": 12,
+   "worker_tracebacks": []
+  }
+ ],
+ "steps_not_run": [],
+ "stopped_because": "all steps ran",
+ "time_scale": 1.0
+}

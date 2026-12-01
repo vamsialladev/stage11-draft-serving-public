@@ -1,0 +1,9 @@
+  10/30 cases
+  20/30 cases
+  30/30 cases
+wrote results\mock\mock-b3-validation-1
+# Run mock-b3-validation-1
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. Arm B, ARM B (templates + exact cache) over MOCK mock-rules-v1, Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: sequential (base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)). Dataset s9v1/validation.
+> **MOCK model:** this run proves the pipeline. It says nothing about quality or real latency.
+

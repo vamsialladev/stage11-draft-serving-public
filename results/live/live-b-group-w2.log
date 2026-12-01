@@ -1,0 +1,5 @@
+wrote results\live\live-b-group-w2
+# Run live-b-group-w2
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. Arm B, ARM B (templates + exact cache) over LIVE claude-haiku-5-5, Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: load (group_100_properties). Dataset sealed/heldout.
+

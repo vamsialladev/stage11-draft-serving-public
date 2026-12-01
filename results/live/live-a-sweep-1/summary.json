@@ -1,0 +1,122 @@
+{
+ "answered": 32,
+ "breakdown_ms": {
+  "model": {
+   "max": 13662.1,
+   "n": 32,
+   "p50": 8277.7,
+   "p95": 12513.8,
+   "p99": 13662.1
+  },
+  "other": {
+   "max": 255.2,
+   "n": 32,
+   "p50": 154.0,
+   "p95": 234.7,
+   "p99": 255.2
+  },
+  "retrieval": {
+   "max": 1455.8,
+   "n": 32,
+   "p50": 577.9,
+   "p95": 1111.0,
+   "p99": 1455.8
+  },
+  "validation": {
+   "max": 0.6,
+   "n": 32,
+   "p50": 0.2,
+   "p95": 0.6,
+   "p99": 0.6
+  },
+  "write": {
+   "max": 0.0,
+   "n": 32,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cross_member_suspects": 0,
+ "draft_rate": 0.9062,
+ "drafts": 29,
+ "fallbacks": {
+  "invalid_result": 1,
+  "unresolvable_conflict": 1
+ },
+ "intake_ms": {
+  "max": 30.7,
+  "n": 32,
+  "p50": 9.3,
+  "p95": 29.5,
+  "p99": 30.7
+ },
+ "kind": "live",
+ "machine_probe": null,
+ "mode": "sweep",
+ "model_only_ms_per_request": {
+  "max": 13662.1,
+  "n": 32,
+  "p50": 8277.7,
+  "p95": 12513.8,
+  "p99": 13662.1
+ },
+ "queue_ms": {
+  "max": 70.7,
+  "n": 32,
+  "p50": 26.7,
+  "p95": 69.6,
+  "p99": 70.7
+ },
+ "requests": 32,
+ "retried_requests": 1,
+ "retrieval_ms_per_call": {
+  "max": 84.26666666666667,
+  "n": 219,
+  "p50": 9.633333333333333,
+  "p95": 53.88333333333333,
+  "p99": 73.92222222222222
+ },
+ "run_id": "live-a-sweep-1",
+ "share_with_draft_within_6s": 0.0,
+ "simulated": false,
+ "spend_usd": 0.051993,
+ "stops": {
+  "invalid_result": 1,
+  "missing_information": 3,
+  "none": 1,
+  "sufficient_evidence": 26,
+  "unresolvable_conflict": 1
+ },
+ "time_to_result_ms_all": {
+  "max": 14313.4,
+  "n": 32,
+  "p50": 9052.4,
+  "p95": 13164.4,
+  "p99": 14313.4
+ },
+ "tokens_in": 290295,
+ "tokens_out": 45824,
+ "turn_e2e_ms": {
+  "max": 6972.6,
+  "n": 112,
+  "p50": 1554.5,
+  "p95": 5850.1,
+  "p99": 6595.6
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 4.0,
+  "n": 32,
+  "p50": 4.0,
+  "p95": 4.0,
+  "p99": 4.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 14313.4,
+  "n": 29,
+  "p50": 9052.4,
+  "p95": 12771.7,
+  "p99": 14313.4
+ }
+}

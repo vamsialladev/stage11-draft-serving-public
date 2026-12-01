@@ -1,0 +1,41 @@
+{
+ "arm": "A",
+ "arm_frozen": true,
+ "cap_warning": false,
+ "cases": 30,
+ "dataset": "sealed",
+ "finished_at_utc": "2026-11-28T14:58:06.848Z",
+ "interrupted": false,
+ "kind": "live",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor.",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 21.4,
+   "p95_ms": 30.1
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 7.9,
+   "p95_ms": 10.3
+  }
+ },
+ "mode": "sequential",
+ "model_calls_billed": 134,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "planned_cases": 30,
+ "profile": "base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)",
+ "run_id": "live-a-stress-r3-rerun",
+ "run_number": 3,
+ "runtime": "LIVE claude-haiku-5-5",
+ "simulated": false,
+ "simulated_delay_median_s": null,
+ "spend_usd": 0.068447,
+ "split": "stress",
+ "stage11_commit": "e10ef26e2329d01f6012d3540b50ab703cfe0cdf",
+ "stage11_tree_clean": true,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-28T14:51:00.857Z",
+ "time_scale": 1.0
+}

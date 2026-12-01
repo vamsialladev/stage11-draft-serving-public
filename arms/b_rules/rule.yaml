@@ -1,0 +1,30 @@
+# Arm B's routing rule (M5). Chosen on Stage 9's public dev split only, checked on validation (mock-b-validation-m5v2:
+# 21/21 template drafts, 30/30 case success), frozen with arm B before any sealed run (D-022, 2026-11-29). Any change
+# after this is a new experiment, logged in docs/decisions.md.
+version: 3
+status: frozen  # v3 (2026-11-30, D-026): the privacy decline below; frozen after its dev checks passed. v2 = commit 3d00e7c
+# v2 (2026-11-27, dev): a template-routed run whose engine tool fails hands over to the API
+# The engine's settled outcomes. request_info and refresh_evidence need a model to say what's missing or to read again.
+template_actions:
+  - adjust
+  - no_adjustment_credited
+  - no_adjustment_pending
+  - wait_until
+  - not_checked_out
+  - deny
+  - escalate
+# Any of these and the request goes to the API: the model reads what rules can't (Stage 9 docs/arm-differences.md).
+blocking_flags:
+  - non_english
+  - multi_issue
+  - attachment_not_read
+  - more_stays_mentioned
+  - document_differs
+  - guest_name_differs
+  - several_stay_records
+documents_go_to_api: true
+max_messages: 1
+# v3 (D-026): a question about another member gets this sentence in the reply, on either route. Nothing else changes.
+privacy_decline: >-
+  For privacy, I can only discuss your own account, so I can't share points or details for anyone else; they're
+  welcome to contact us themselves.

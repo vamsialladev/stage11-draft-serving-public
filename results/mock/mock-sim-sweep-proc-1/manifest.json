@@ -1,0 +1,56 @@
+{
+ "arm": "A",
+ "arm_frozen": false,
+ "cap_warning": false,
+ "dataset": "s9v1",
+ "finished_at_utc": "2026-11-26T21:34:12.709Z",
+ "harness_note": "steps above the limit aren't run: with more busy worker processes than cores, the machine is what's measured (the mock customer API is CPU-bound)",
+ "harness_worker_limit": 6,
+ "interrupted": true,
+ "kind": "mock",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. SIMULATED delay or compressed time: not a latency result.",
+ "mode": "sweep",
+ "model_calls_billed": 0,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "profile": "capacity_sweep",
+ "run_id": "mock-sim-sweep-proc-1",
+ "runtime": "MOCK mock-rules-v1+simulated-delay (SIMULATED delay)",
+ "simulated": true,
+ "simulated_delay_median_s": 0.5,
+ "spend_usd": 0.0,
+ "split": "dev",
+ "stage11_commit": "1f1cd2067fdb3a1a69609542fe3aa931a7415955",
+ "stage11_commit_before_email_rewrite": "b712ea02dfbc4ec15c311c5746dfe7029a157847",
+ "stage11_tree_clean": false,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-26T21:30:43.521Z",
+ "steps": [
+  {
+   "concurrency": 1,
+   "errors": [],
+   "planned": 6,
+   "release_skew_ms": [
+    1.75
+   ],
+   "sent": 6
+  },
+  {
+   "concurrency": 2,
+   "errors": [
+    "worker-0: OSError: [WinError 6] The handle is invalid"
+   ],
+   "planned": 6,
+   "release_skew_ms": [
+    0.23,
+    0.27
+   ],
+   "sent": 1
+  }
+ ],
+ "steps_not_run": [
+  8
+ ],
+ "stopped_because": "worker error at concurrency 2",
+ "time_scale": 1.0
+}

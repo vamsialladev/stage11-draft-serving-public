@@ -1,0 +1,7 @@
+{"arrival_ms": 3.6, "dataset_case": "DV-038", "intake_ms": 111.3, "request": 0, "step": 1, "taken_ms": 3.6, "worker": 0}
+{"arrival_ms": 7024.5, "dataset_case": "DV-076", "intake_ms": 83.9, "request": 1, "step": 1, "taken_ms": 7024.5, "worker": 0}
+{"arrival_ms": 12031.1, "dataset_case": "DV-053", "intake_ms": 51.1, "request": 2, "step": 1, "taken_ms": 12031.1, "worker": 0}
+{"arrival_ms": 14346.9, "dataset_case": "DV-048", "intake_ms": 67.6, "request": 3, "step": 1, "taken_ms": 14346.9, "worker": 0}
+{"arrival_ms": 20972.8, "dataset_case": "DV-028", "intake_ms": 47.5, "request": 4, "step": 1, "taken_ms": 20972.8, "worker": 0}
+{"arrival_ms": 28050.6, "dataset_case": "DV-085", "intake_ms": 109.5, "request": 5, "step": 1, "taken_ms": 28050.6, "worker": 0}
+{"arrival_ms": 2.3, "dataset_case": "DV-065", "intake_ms": 101.2, "request": 1, "step": 2, "taken_ms": 2.3, "worker": 1}

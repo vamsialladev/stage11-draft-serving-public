@@ -1,0 +1,23 @@
+name: Sealed data check
+
+# This repo is a public snapshot of a private working repo. The sealed comparison split stays private; this job
+# fails if any of it (a sentence, a label file, or the private seed) appears in the tree.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  no-sealed-data:
+    name: No sealed data in the public tree
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Scan every file against the sealed split's fingerprints
+        run: python -I scripts/check_no_sealed.py .

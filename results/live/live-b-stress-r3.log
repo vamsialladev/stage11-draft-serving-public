@@ -1,0 +1,33 @@
+  10/30 cases
+  20/30 cases
+job dead id=37 kind=investigate_case code=requester_inactive
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\projects\project1\stage11-draft-serving\bench\driver.py", line 638, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\bench\driver.py", line 627, in main
+    folder = {"sequential": run_sequential, "load": run_load, "sweep": run_sweep}[args.mode](args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\bench\driver.py", line 219, in run_sequential
+    results.append(journey.run_case(item, labels[item.case_id], args.run_number, shared.kind))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\s11\journey.py", line 188, in run_case
+    return self.run(item, label, run_number, kind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\evaluations\journey.py", line 436, in run
+    self._work_b(case, label, trace, original)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\evaluations\journey.py", line 332, in _work_b
+    self._other_stays_b(case, label, trace, original)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\evaluations\journey.py", line 385, in _other_stays_b
+    self._work_b(other, label, trace, original)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\evaluations\journey.py", line 322, in _work_b
+    run = agent.run(case)
+          ^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\benchmarks\agents\conventional_scripted.py", line 95, in run
+    self._act(other, path)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\benchmarks\agents\conventional_scripted.py", line 126, in _act
+    assert rec is not None, f"{case.reference} has no result: the worker didn't finish"
+           ^^^^^^^^^^^^^^^
+AssertionError: C-000032 has no result: the worker didn't finish

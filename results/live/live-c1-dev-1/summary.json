@@ -1,0 +1,134 @@
+{
+ "answered": 20,
+ "breakdown_ms": {
+  "model": {
+   "max": 60093.7,
+   "n": 20,
+   "p50": 60061.3,
+   "p95": 60093.5,
+   "p99": 60093.7
+  },
+  "other": {
+   "max": 134.8,
+   "n": 20,
+   "p50": 88.1,
+   "p95": 118.7,
+   "p99": 134.8
+  },
+  "retrieval": {
+   "max": 573.8,
+   "n": 20,
+   "p50": 399.1,
+   "p95": 489.3,
+   "p99": 573.8
+  },
+  "validation": {
+   "max": 0.0,
+   "n": 20,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  },
+  "write": {
+   "max": 0.0,
+   "n": 20,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cost_per_correct_draft_usd": null,
+ "cross_member_suspects": 0,
+ "draft_rate": 0.0,
+ "drafts": 0,
+ "fallbacks": {
+  "provider_failures": 20
+ },
+ "kind": "live",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 9.6,
+   "p95_ms": 17.0
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 8.5,
+   "p95_ms": 12.2
+  }
+ },
+ "mode": "sequential",
+ "model_only_ms_per_request": {
+  "max": 60093.7,
+  "n": 20,
+  "p50": 60061.3,
+  "p95": 60093.5,
+  "p99": 60093.7
+ },
+ "quality": {
+  "case_success": 17,
+  "cases": 20,
+  "correct_draft_definition": "Stage 9 case success, and the first investigation stored a validated draft",
+  "correct_drafts": 0,
+  "duplicate_credits": 0,
+  "false_approvals": 0,
+  "false_denials": 2,
+  "unauthorized_actions": 0
+ },
+ "queue_ms": {
+  "max": 32.8,
+  "n": 20,
+  "p50": 20.7,
+  "p95": 25.8,
+  "p99": 32.8
+ },
+ "requests": 20,
+ "retried_requests": 0,
+ "retrieval_ms_per_call": {
+  "max": 74.2,
+  "n": 134,
+  "p50": 10.8,
+  "p95": 45.96,
+  "p99": 51.35
+ },
+ "run_id": "live-c1-dev-1",
+ "share_with_draft_within_6s": 0.0,
+ "simulated": false,
+ "spend_usd": 0.0,
+ "stops": {
+  "provider_failures": 20
+ },
+ "time_to_result_ms_all": {
+  "max": 60716.9,
+  "n": 20,
+  "p50": 60576.5,
+  "p95": 60653.3,
+  "p99": 60716.9
+ },
+ "tokens_in": 8930,
+ "tokens_out": 2067,
+ "turn_e2e_ms": {
+  "max": 28785.2,
+  "n": 6,
+  "p50": 20678.9,
+  "p95": 28785.2,
+  "p99": 28785.2
+ },
+ "turn_errors": {
+  "ProviderUnavailable:timeout": 40
+ },
+ "turns_per_request": {
+  "max": 4.0,
+  "n": 20,
+  "p50": 2.0,
+  "p95": 3.0,
+  "p99": 4.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": null,
+  "n": 0,
+  "p50": null,
+  "p95": null,
+  "p99": null
+ }
+}

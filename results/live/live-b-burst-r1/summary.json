@@ -1,0 +1,203 @@
+{
+ "answered": 32,
+ "breakdown_ms": {
+  "model": {
+   "max": 13262.7,
+   "n": 32,
+   "p50": 0.6,
+   "p95": 9848.3,
+   "p99": 13262.7
+  },
+  "other": {
+   "max": 254.5,
+   "n": 32,
+   "p50": 123.5,
+   "p95": 249.1,
+   "p99": 254.5
+  },
+  "retrieval": {
+   "max": 1183.7,
+   "n": 32,
+   "p50": 775.3,
+   "p95": 1167.3,
+   "p99": 1183.7
+  },
+  "validation": {
+   "max": 1.0,
+   "n": 32,
+   "p50": 0.2,
+   "p95": 0.7,
+   "p99": 1.0
+  },
+  "write": {
+   "max": 0.0,
+   "n": 32,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cross_member_suspects": 0,
+ "draft_rate": 1.0,
+ "drafts": 32,
+ "fallbacks": {},
+ "intake_ms": {
+  "max": 33.5,
+  "n": 32,
+  "p50": 16.6,
+  "p95": 32.7,
+  "p99": 33.5
+ },
+ "kind": "live",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 12.8,
+   "p95_ms": 14.3
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 12.3,
+   "p95_ms": 16.8
+  }
+ },
+ "mode": "load",
+ "model_only_ms_per_request": {
+  "max": 13262.7,
+  "n": 32,
+  "p50": 0.6,
+  "p95": 9848.3,
+  "p99": 13262.7
+ },
+ "queue_ms": {
+  "max": 9686.5,
+  "n": 32,
+  "p50": 46.9,
+  "p95": 2311.7,
+  "p99": 9686.5
+ },
+ "requests": 32,
+ "retried_requests": 0,
+ "retrieval_ms_per_call": {
+  "max": 75.27499999999999,
+  "n": 194,
+  "p50": 13.6,
+  "p95": 66.64,
+  "p99": 72.59
+ },
+ "routes": {
+  "api": {
+   "cost_usd": 0.009196,
+   "drafts": 6,
+   "model_ms": {
+    "max": 9848.3,
+    "n": 6,
+    "p50": 8726.4,
+    "p95": 9848.3,
+    "p99": 9848.3
+   },
+   "reasons": {
+    "documents": 2,
+    "flag:attachment_not_read": 1,
+    "flag:multi_issue": 1,
+    "flag:non_english": 1,
+    "no_single_stay": 1
+   },
+   "requests": 6,
+   "vdr_ms_drafts_only": {
+    "max": 11305.5,
+    "n": 6,
+    "p50": 9802.7,
+    "p95": 11305.5,
+    "p99": 11305.5
+   }
+  },
+  "cache_hits": 0,
+  "template": {
+   "cost_usd": 0.0,
+   "drafts": 25,
+   "model_ms": {
+    "max": 4.8,
+    "n": 25,
+    "p50": 0.5,
+    "p95": 0.7,
+    "p99": 4.8
+   },
+   "reasons": {
+    "routine:adjust": 14,
+    "routine:deny": 4,
+    "routine:no_adjustment_credited": 3,
+    "routine:no_adjustment_pending": 1,
+    "routine:wait_until": 3
+   },
+   "requests": 25,
+   "vdr_ms_drafts_only": {
+    "max": 10582.8,
+    "n": 25,
+    "p50": 952.2,
+    "p95": 3211.0,
+    "p99": 10582.8
+   }
+  },
+  "template_then_api": {
+   "cost_usd": 0.001568,
+   "drafts": 1,
+   "model_ms": {
+    "max": 13262.7,
+    "n": 1,
+    "p50": 13262.7,
+    "p95": 13262.7,
+    "p99": 13262.7
+   },
+   "reasons": {
+    "routine:escalate": 1
+   },
+   "requests": 1,
+   "vdr_ms_drafts_only": {
+    "max": 14082.3,
+    "n": 1,
+    "p50": 14082.3,
+    "p95": 14082.3,
+    "p99": 14082.3
+   }
+  }
+ },
+ "run_id": "live-b-burst-r1",
+ "share_with_draft_within_6s": 0.75,
+ "simulated": false,
+ "spend_usd": 0.010764,
+ "stops": {
+  "sufficient_evidence": 32
+ },
+ "time_to_result_ms_all": {
+  "max": 14082.3,
+  "n": 32,
+  "p50": 968.3,
+  "p95": 11305.5,
+  "p99": 14082.3
+ },
+ "tokens_in": 57513,
+ "tokens_out": 10007,
+ "turn_e2e_ms": {
+  "max": 8915.0,
+  "n": 74,
+  "p50": 0.4,
+  "p95": 6165.6,
+  "p99": 8915.0
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 5.0,
+  "n": 32,
+  "p50": 2.0,
+  "p95": 4.0,
+  "p99": 5.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 14082.3,
+  "n": 32,
+  "p50": 968.3,
+  "p95": 11305.5,
+  "p99": 14082.3
+ }
+}

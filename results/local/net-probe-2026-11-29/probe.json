@@ -1,0 +1,18 @@
+{
+  "run_id": "net-probe-2026-11-29",
+  "at_utc": "2026-11-29T12:34:20+00:00",
+  "url": "https://api.anthropic.com/v1/models",
+  "auth": "none (expected 401; nothing billed)",
+  "machine": "Windows 11, home Wi-Fi (owner's laptop)",
+  "statuses": [
+    401
+  ],
+  "first_request_s": 0.1448,
+  "reused_round_trip_s": {
+    "n": 30,
+    "p50": 0.0558,
+    "p95": 0.0929,
+    "p99": 0.094,
+    "max": 0.094
+  }
+}

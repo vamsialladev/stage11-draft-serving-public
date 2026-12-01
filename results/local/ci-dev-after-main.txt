@@ -1,0 +1,122 @@
+All checks passed!
+94 files already formatted
+no record cites an old hash
+clone at 97f6b1f (pinned 97f6b1f), clean: True
+frozen files: 121; same 94; changed 27; missing 0
+  differs from Stage 9's freeze: app/adapters/local_demo_identity.py
+  differs from Stage 9's freeze: app/adapters/mock_customer_api.py
+  differs from Stage 9's freeze: app/adapters/oidc_identity.py
+  differs from Stage 9's freeze: AI STEP, reviewed app/ai/config.py
+  differs from Stage 9's freeze: AI STEP, reviewed app/ai/harness.py
+  differs from Stage 9's freeze: app/api/contracts/openapi-v1.json
+  differs from Stage 9's freeze: app/api/router.py
+  differs from Stage 9's freeze: app/api/schemas.py
+  differs from Stage 9's freeze: app/main.py
+  differs from Stage 9's freeze: app/persistence/models.py
+  differs from Stage 9's freeze: app/preflight.py
+  differs from Stage 9's freeze: app/seed.py
+  differs from Stage 9's freeze: app/services/assisted.py
+  differs from Stage 9's freeze: app/services/cases.py
+  differs from Stage 9's freeze: app/services/conventional.py
+  differs from Stage 9's freeze: app/services/customer_config.py
+  differs from Stage 9's freeze: app/services/instrumentation.py
+  differs from Stage 9's freeze: app/services/jobs.py
+  differs from Stage 9's freeze: app/services/metrics.py
+  differs from Stage 9's freeze: app/services/systems.py
+  differs from Stage 9's freeze: app/services/write_path.py
+  differs from Stage 9's freeze: app/settings.py
+  differs from Stage 9's freeze: app/web/console.py
+  differs from Stage 9's freeze: app/worker.py
+  differs from Stage 9's freeze: AI STEP, reviewed config/ai/hg-demo.yaml
+  differs from Stage 9's freeze: config/customers/hg-demo.yaml
+  differs from Stage 9's freeze: mock_customer_api/api.py
+OK: pinned, clean, matches Stage 11's pin; every AI-step change since Stage 9's freeze is reviewed
+........................................................................ [ 85%]
+............                                                             [100%]
+=================================== PASSES ====================================
+=========================== short test summary info ===========================
+PASSED tests/test_arm_b.py::test_routine_request_goes_to_a_template
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs0-member_not_confirmed]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs1-no_single_stay]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs2-action:request_info]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs3-flag:non_english]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs4-flag:multi_issue]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs5-documents]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs6-several_messages]
+PASSED tests/test_arm_b.py::test_informational_flags_alone_stay_routine
+PASSED tests/test_arm_b.py::test_template_numbers_come_only_from_the_engine
+PASSED tests/test_arm_b.py::test_templates_pass_stage9_validation
+PASSED tests/test_arm_b.py::test_cache_key_covers_every_message_and_tool_result
+PASSED tests/test_arm_b.py::test_template_path_never_calls_the_api
+PASSED tests/test_arm_b.py::test_api_path_uses_the_exact_cache
+PASSED tests/test_arm_b.py::test_a_failed_engine_tool_hands_the_run_to_the_api
+PASSED tests/test_arm_b.py::test_template_turns_carry_state_the_api_adapter_can_send_back
+PASSED tests/test_driver_guards.py::test_live_needs_confirm_paid
+PASSED tests/test_driver_guards.py::test_live_needs_a_run_limit
+PASSED tests/test_driver_guards.py::test_live_refuses_simulated_time
+PASSED tests/test_driver_guards.py::test_live_needs_preflight_ready
+PASSED tests/test_driver_guards.py::test_sealed_never_runs_on_mock
+PASSED tests/test_driver_guards.py::test_sealed_needs_the_arm_frozen
+PASSED tests/test_driver_guards.py::test_sealed_needs_a_clean_tree
+PASSED tests/test_driver_guards.py::test_runtime_refuses_live_without_settings
+PASSED tests/test_driver_guards.py::test_mock_runtime_uses_the_app_wrapping
+PASSED tests/test_driver_guards.py::test_simulated_delay_wraps_mock_only
+PASSED tests/test_driver_guards.py::test_profiles_come_from_targets
+PASSED tests/test_driver_guards.py::test_harness_gauge
+PASSED tests/test_driver_guards.py::test_freeze_detects_a_change
+PASSED tests/test_gateway.py::test_ok_and_traces_without_content
+PASSED tests/test_gateway.py::test_unknown_key_is_refused_before_any_work
+PASSED tests/test_gateway.py::test_rate_limit_is_429_with_retry_after
+PASSED tests/test_gateway.py::test_full_queue_is_503_with_retry_after_and_rules_hint
+PASSED tests/test_gateway.py::test_deadline_in_queue_never_reaches_the_backend
+PASSED tests/test_gateway.py::test_deadline_upstream_is_504
+PASSED tests/test_gateway.py::test_a_caller_that_leaves_cancels_the_backend_call
+PASSED tests/test_gateway.py::test_backend_failure_falls_back_then_circuit_opens
+PASSED tests/test_gateway.py::test_no_backend_left_is_503_rules
+PASSED tests/test_gateway.py::test_kill_switch
+PASSED tests/test_gateway.py::test_streaming_measures_ttft_and_releases_the_slot
+PASSED tests/test_gateway.py::test_keys_are_hashed_and_written_to_a_file
+PASSED tests/test_openai_compat.py::test_tool_call_round_trip
+PASSED tests/test_openai_compat.py::test_bad_tool_arguments_are_counted_not_crashed
+PASSED tests/test_openai_compat.py::test_finish_reasons
+PASSED tests/test_openai_compat.py::test_status_mapping[429-ProviderUnavailable]
+PASSED tests/test_openai_compat.py::test_status_mapping[503-ProviderUnavailable]
+PASSED tests/test_openai_compat.py::test_status_mapping[500-ProviderUnavailable]
+PASSED tests/test_openai_compat.py::test_status_mapping[400-ProviderRejected]
+PASSED tests/test_openai_compat.py::test_status_mapping[401-ProviderRejected]
+PASSED tests/test_openai_compat.py::test_timeouts_are_unavailable
+PASSED tests/test_openai_compat.py::test_streaming_assembles_tool_calls_and_times_them
+PASSED tests/test_openai_compat.py::test_no_vision
+PASSED tests/test_preflight.py::test_ready_and_no_value_printed
+PASSED tests/test_preflight.py::test_missing_and_invalid_are_named_without_values
+PASSED tests/test_preflight.py::test_a_model_outside_stage9s_list_is_refused
+PASSED tests/test_preflight.py::test_process_environment_wins_over_the_file
+PASSED tests/test_preflight.py::test_env_is_git_ignored_here
+PASSED tests/test_preflight.py::test_env_example_lists_names_only
+PASSED tests/test_report.py::test_sequential_uses_the_first_investigation_of_each_case
+PASSED tests/test_report.py::test_load_matches_by_arrival_and_keeps_retries_together
+PASSED tests/test_sealed_split.py::test_every_sealed_file_matches_its_hash
+PASSED tests/test_sealed_split.py::test_seed_is_the_one_declared_in_the_plan
+PASSED tests/test_sealed_split.py::test_splits_have_the_registered_sizes
+PASSED tests/test_sealed_split.py::test_every_attachment_is_sealed_with_its_case
+PASSED tests/test_sealed_split.py::test_wording_sample_was_fixed_from_sealed_ids_only
+PASSED tests/test_sealed_split.py::test_sealed_cases_are_new_to_stage9
+PASSED tests/test_sealed_split.py::test_stage9_clone_matches_the_reviewed_pin
+PASSED tests/test_spend.py::test_a_call_is_recorded_after_it_happens
+PASSED tests/test_spend.py::test_no_call_when_the_worst_case_could_pass_the_run_limit
+PASSED tests/test_spend.py::test_the_stage_cap_counts_earlier_spend
+PASSED tests/test_spend.py::test_calls_in_flight_are_reserved
+PASSED tests/test_spend.py::test_a_run_id_is_used_once
+PASSED tests/test_spend.py::test_warning_at_80_percent_of_the_api_cap
+PASSED tests/test_spend.py::test_mock_models_pass_straight_through
+PASSED tests/test_spend.py::test_a_failed_call_releases_its_reservation
+PASSED tests/test_timing.py::test_union_counts_overlap_once
+PASSED tests/test_timing.py::test_breakdown_parallel_reads_and_other
+PASSED tests/test_timing.py::test_breakdown_clips_to_the_window
+PASSED tests/test_timing.py::test_timed_provider_records_turns_without_content
+PASSED tests/test_timing.py::test_timed_provider_keeps_only_a_short_status_word_on_errors
+PASSED tests/test_timing.py::test_timed_systems_kinds
+PASSED tests/test_timing.py::test_patches_are_restored_even_after_an_error
+PASSED tests/test_timing.py::test_policy_search_is_attributed_by_engine_and_validation_by_thread
+PASSED tests/test_timing.py::test_nearest_rank
+84 passed, 3 deselected in 37.60s

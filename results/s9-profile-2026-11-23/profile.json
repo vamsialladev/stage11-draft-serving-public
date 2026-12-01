@@ -1,0 +1,673 @@
+{
+ "label": "SYNTHETIC data, simulated engagement. Stage 9 live Claude Haiku 5.5 runs, concurrency 1, benchmark environment. Observations only.",
+ "prices_per_mtok": {
+  "input": 0.1,
+  "output": 0.5,
+  "source": "config/ai/hg-demo.yaml"
+ },
+ "cost_check": [
+  {
+   "run": "c-heldout-r1",
+   "fault": null,
+   "manifest_total_usd": 0.13652,
+   "results_sum_usd": 0.13652,
+   "ledger_sum_usd": 0.13652,
+   "ledger_rows": 297,
+   "cases": 80,
+   "started_or_finished_utc": "2026-11-07T17:21:12Z"
+  },
+  {
+   "run": "c-heldout-r2",
+   "fault": null,
+   "manifest_total_usd": 0.135411,
+   "results_sum_usd": 0.135411,
+   "ledger_sum_usd": 0.135411,
+   "ledger_rows": 297,
+   "cases": 80,
+   "started_or_finished_utc": "2026-11-07T17:35:40Z"
+  },
+  {
+   "run": "c-heldout-r3",
+   "fault": null,
+   "manifest_total_usd": 0.13623,
+   "results_sum_usd": 0.13623,
+   "ledger_sum_usd": 0.13623,
+   "ledger_rows": 302,
+   "cases": 80,
+   "started_or_finished_utc": "2026-11-07T17:50:03Z"
+  },
+  {
+   "run": "c-live-dev",
+   "fault": null,
+   "manifest_total_usd": 0.180425,
+   "results_sum_usd": 0.180425,
+   "ledger_sum_usd": 0.361536,
+   "ledger_rows": 780,
+   "cases": 100,
+   "started_or_finished_utc": "2026-11-07T16:17:49Z"
+  },
+  {
+   "run": "c-live-validation",
+   "fault": null,
+   "manifest_total_usd": 0.048533,
+   "results_sum_usd": 0.048533,
+   "ledger_sum_usd": 0.100262,
+   "ledger_rows": 222,
+   "cases": 30,
+   "started_or_finished_utc": "2026-11-07T16:22:50Z"
+  },
+  {
+   "run": "c-stress",
+   "fault": null,
+   "manifest_total_usd": 0.063217,
+   "results_sum_usd": 0.063217,
+   "ledger_sum_usd": 0.063217,
+   "ledger_rows": 128,
+   "cases": 30,
+   "started_or_finished_utc": "2026-11-07T18:19:32Z"
+  },
+  {
+   "run": "c-stress-r2",
+   "fault": null,
+   "manifest_total_usd": 0.064967,
+   "results_sum_usd": 0.064967,
+   "ledger_sum_usd": 0.064967,
+   "ledger_rows": 130,
+   "cases": 30,
+   "started_or_finished_utc": "2026-11-07T18:45:06Z"
+  },
+  {
+   "run": "c-stress-r3",
+   "fault": null,
+   "manifest_total_usd": 0.061053,
+   "results_sum_usd": 0.061053,
+   "ledger_sum_usd": 0.061053,
+   "ledger_rows": 123,
+   "cases": 30,
+   "started_or_finished_utc": "2026-11-07T18:51:28Z"
+  },
+  {
+   "run": "c-fairness",
+   "fault": null,
+   "manifest_total_usd": 0.058555,
+   "results_sum_usd": 0.058555,
+   "ledger_sum_usd": 0.058555,
+   "ledger_rows": 128,
+   "cases": 40,
+   "started_or_finished_utc": "2026-11-07T18:27:36Z"
+  },
+  {
+   "run": "c-heldout-lost",
+   "fault": "commit_then_lost",
+   "manifest_total_usd": 0.135272,
+   "results_sum_usd": 0.135272,
+   "ledger_sum_usd": 0.135272,
+   "ledger_rows": 296,
+   "cases": 80,
+   "started_or_finished_utc": "2026-11-07T18:11:15Z"
+  },
+  {
+   "run": "ablation-no-repair",
+   "fault": null,
+   "manifest_total_usd": 0.171142,
+   "results_sum_usd": 0.171142,
+   "ledger_sum_usd": 0.171142,
+   "ledger_rows": 380,
+   "cases": 100,
+   "started_or_finished_utc": "2026-11-07T19:10:28Z"
+  },
+  {
+   "run": "ablation-three-turns",
+   "fault": null,
+   "manifest_total_usd": 0.146695,
+   "results_sum_usd": 0.146695,
+   "ledger_sum_usd": 0.146695,
+   "ledger_rows": 346,
+   "cases": 100,
+   "started_or_finished_utc": "2026-11-07T19:25:54Z"
+  },
+  {
+   "run": "ablation-half-context",
+   "fault": null,
+   "manifest_total_usd": 0.179952,
+   "results_sum_usd": 0.179952,
+   "ledger_sum_usd": 0.179952,
+   "ledger_rows": 388,
+   "cases": 100,
+   "started_or_finished_utc": "2026-11-07T19:44:34Z"
+  }
+ ],
+ "ledger_total_usd_all_runs": 1.828312,
+ "ledger_rows_all_runs": 3976,
+ "heldout": {
+  "runs": [
+   "c-heldout-r1",
+   "c-heldout-r2",
+   "c-heldout-r3"
+  ],
+  "case_runs": 240,
+  "unmatched_cases": [],
+  "ledger_rows_left_over": {
+   "c-heldout-r1": 0,
+   "c-heldout-r2": 0,
+   "c-heldout-r3": 0
+  },
+  "turns_per_case": {
+   "n": 240,
+   "p50": 4.0,
+   "p95_nearest_rank": 6.0,
+   "p95_stage9_method": 7.0,
+   "p99_nearest_rank": 7.0,
+   "max": 8.0,
+   "mean": 3.7333
+  },
+  "turns_per_case_counts": {
+   "2": 11,
+   "3": 104,
+   "4": 96,
+   "5": 10,
+   "6": 7,
+   "7": 10,
+   "8": 2
+  },
+  "ai_runs_per_case": {
+   "1": 219,
+   "2": 21
+  },
+  "input_tokens_per_turn": {
+   "n": 896,
+   "p50": 2461.0,
+   "p95_nearest_rank": 3071.0,
+   "p95_stage9_method": 3071.0,
+   "p99_nearest_rank": 4214.0,
+   "max": 5307.0,
+   "mean": 2565.0938
+  },
+  "output_tokens_per_turn": {
+   "n": 896,
+   "p50": 141.0,
+   "p95_nearest_rank": 1143.0,
+   "p95_stage9_method": 1143.0,
+   "p99_nearest_rank": 1477.0,
+   "max": 1881.0,
+   "mean": 397.1585
+  },
+  "output_tokens_last_turn": {
+   "n": 240,
+   "p50": 992.0,
+   "p95_nearest_rank": 1404.0,
+   "p95_stage9_method": 1408.0,
+   "p99_nearest_rank": 1595.0,
+   "max": 1881.0,
+   "mean": 992.1625
+  },
+  "input_tokens_per_case": {
+   "n": 240,
+   "p50": 9882.0,
+   "p95_nearest_rank": 14975.0,
+   "p95_stage9_method": 17393.0,
+   "p99_nearest_rank": 19361.0,
+   "max": 21867.0,
+   "mean": 9576.35
+  },
+  "output_tokens_per_case": {
+   "n": 240,
+   "p50": 1327.0,
+   "p95_nearest_rank": 2505.0,
+   "p95_stage9_method": 2506.0,
+   "p99_nearest_rank": 3336.0,
+   "max": 3796.0,
+   "mean": 1482.725
+  },
+  "latency_s_worst_investigation": {
+   "n": 240,
+   "p50": 7.733,
+   "p95_nearest_rank": 11.5,
+   "p95_stage9_method": 11.577,
+   "p99_nearest_rank": 15.36,
+   "max": 25.0,
+   "mean": 8.0598
+  },
+  "latency_s_by_turns_single_run_cases": {
+   "2": {
+    "n": 11,
+    "p50": 3.266,
+    "p95_nearest_rank": 9.171,
+    "p95_stage9_method": 9.171,
+    "p99_nearest_rank": 9.171,
+    "max": 9.171,
+    "mean": 4.2607
+   },
+   "3": {
+    "n": 104,
+    "p50": 7.436,
+    "p95_nearest_rank": 9.938,
+    "p95_stage9_method": 9.938,
+    "p99_nearest_rank": 10.75,
+    "max": 15.36,
+    "mean": 7.6307
+   },
+   "4": {
+    "n": 96,
+    "p50": 8.03,
+    "p95_nearest_rank": 13.155,
+    "p95_stage9_method": 13.155,
+    "p99_nearest_rank": 25.0,
+    "max": 25.0,
+    "mean": 8.7184
+   },
+   "5": {
+    "n": 8,
+    "p50": 11.235,
+    "p95_nearest_rank": 12.53,
+    "p95_stage9_method": 12.53,
+    "p99_nearest_rank": 12.53,
+    "max": 12.53,
+    "mean": 11.1713
+   }
+  },
+  "latency_vs_turns_fit": {
+   "seconds_per_turn": 1.666,
+   "intercept_s": 2.3,
+   "n": 219
+  },
+  "cost_per_case_usd": {
+   "n": 240,
+   "p50": 0.001614,
+   "p95_nearest_rank": 0.002893,
+   "p95_stage9_method": 0.002927,
+   "p99_nearest_rank": 0.003608,
+   "max": 0.004087,
+   "mean": 0.0017
+  },
+  "cost_total_usd_from_turns": 0.407759,
+  "cost_share_input": 0.5636,
+  "cost_share_output": 0.4364,
+  "by_turn_index": [
+   {
+    "turn": 1,
+    "turns": 240,
+    "input_p50": 2139,
+    "output_p50": 113,
+    "output_p95": 173,
+    "cost_share": 0.1609
+   },
+   {
+    "turn": 2,
+    "turns": 240,
+    "input_p50": 2442,
+    "output_p50": 115,
+    "output_p95": 312,
+    "cost_share": 0.1917
+   },
+   {
+    "turn": 3,
+    "turns": 229,
+    "input_p50": 2804,
+    "output_p50": 821,
+    "output_p95": 1404,
+    "cost_share": 0.3405
+   },
+   {
+    "turn": 4,
+    "turns": 125,
+    "input_p50": 2937,
+    "output_p50": 926,
+    "output_p95": 1132,
+    "cost_share": 0.2238
+   },
+   {
+    "turn": 5,
+    "turns": 29,
+    "input_p50": 2426,
+    "output_p50": 161,
+    "output_p95": 1086,
+    "cost_share": 0.0364
+   },
+   {
+    "turn": 6,
+    "turns": 19,
+    "input_p50": 2748,
+    "output_p50": 147,
+    "output_p95": 1109,
+    "cost_share": 0.0228
+   },
+   {
+    "turn": 7,
+    "turns": 12,
+    "input_p50": 2785,
+    "output_p50": 837,
+    "output_p95": 1140,
+    "cost_share": 0.02
+   },
+   {
+    "turn": 8,
+    "turns": 2,
+    "input_p50": 2940,
+    "output_p50": 821,
+    "output_p95": 1142,
+    "cost_share": 0.0039
+   }
+  ],
+  "stops": {
+   "sufficient_evidence": 240,
+   "unresolvable_conflict": 9,
+   "invalid_result": 3,
+   "missing_information": 9
+  },
+  "fallback_case_runs": 12,
+  "fallback_cases": {
+   "HO-xxx": 3,
+   "HO-xxx": 1,
+   "HO-xxx": 3,
+   "HO-xxx": 3,
+   "HO-xxx": 1,
+   "HO-xxx": 1
+  },
+  "fallback_cost_usd": 0.015238,
+  "fallback_cost_share": 0.0373,
+  "by_scenario": [
+   {
+    "scenario": "K01",
+    "case_runs": 18,
+    "cost_share": 0.0646,
+    "cost_per_case_usd": 0.001466,
+    "latency_p50_s": 7.14,
+    "latency_max_s": 9.125,
+    "turns_mean": 3.5,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "K04",
+    "case_runs": 9,
+    "cost_share": 0.0643,
+    "cost_per_case_usd": 0.002917,
+    "latency_p50_s": 7.125,
+    "latency_max_s": 10.688,
+    "turns_mean": 6.56,
+    "fallbacks": 2
+   },
+   {
+    "scenario": "D03",
+    "case_runs": 9,
+    "cost_share": 0.0473,
+    "cost_per_case_usd": 0.002147,
+    "latency_p50_s": 8.171,
+    "latency_max_s": 11.671,
+    "turns_mean": 4.56,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D19",
+    "case_runs": 9,
+    "cost_share": 0.0445,
+    "cost_per_case_usd": 0.002019,
+    "latency_p50_s": 7.297,
+    "latency_max_s": 10.952,
+    "turns_mean": 4.44,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "K02",
+    "case_runs": 12,
+    "cost_share": 0.0439,
+    "cost_per_case_usd": 0.001495,
+    "latency_p50_s": 7.64,
+    "latency_max_s": 9.0,
+    "turns_mean": 3.25,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D16",
+    "case_runs": 9,
+    "cost_share": 0.0431,
+    "cost_per_case_usd": 0.001955,
+    "latency_p50_s": 10.139,
+    "latency_max_s": 25.0,
+    "turns_mean": 3.22,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D10",
+    "case_runs": 6,
+    "cost_share": 0.0423,
+    "cost_per_case_usd": 0.002879,
+    "latency_p50_s": 7.187,
+    "latency_max_s": 8.063,
+    "turns_mean": 6.83,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D22",
+    "case_runs": 9,
+    "cost_share": 0.0403,
+    "cost_per_case_usd": 0.001827,
+    "latency_p50_s": 8.655,
+    "latency_max_s": 12.53,
+    "turns_mean": 3.89,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D17",
+    "case_runs": 9,
+    "cost_share": 0.0389,
+    "cost_per_case_usd": 0.001764,
+    "latency_p50_s": 7.922,
+    "latency_max_s": 11.906,
+    "turns_mean": 4.0,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D06",
+    "case_runs": 9,
+    "cost_share": 0.0386,
+    "cost_per_case_usd": 0.00175,
+    "latency_p50_s": 7.844,
+    "latency_max_s": 11.235,
+    "turns_mean": 4.0,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D07",
+    "case_runs": 6,
+    "cost_share": 0.0372,
+    "cost_per_case_usd": 0.00253,
+    "latency_p50_s": 11.828,
+    "latency_max_s": 14.5,
+    "turns_mean": 4.0,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D13",
+    "case_runs": 9,
+    "cost_share": 0.0356,
+    "cost_per_case_usd": 0.001613,
+    "latency_p50_s": 7.625,
+    "latency_max_s": 9.64,
+    "turns_mean": 3.78,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D23",
+    "case_runs": 9,
+    "cost_share": 0.0355,
+    "cost_per_case_usd": 0.001612,
+    "latency_p50_s": 9.625,
+    "latency_max_s": 10.452,
+    "turns_mean": 2.89,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D20",
+    "case_runs": 9,
+    "cost_share": 0.0348,
+    "cost_per_case_usd": 0.001579,
+    "latency_p50_s": 8.89,
+    "latency_max_s": 10.75,
+    "turns_mean": 3.11,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D12",
+    "case_runs": 9,
+    "cost_share": 0.0343,
+    "cost_per_case_usd": 0.001555,
+    "latency_p50_s": 7.5,
+    "latency_max_s": 8.437,
+    "turns_mean": 3.67,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "K03",
+    "case_runs": 9,
+    "cost_share": 0.0337,
+    "cost_per_case_usd": 0.001527,
+    "latency_p50_s": 7.672,
+    "latency_max_s": 10.797,
+    "turns_mean": 3.33,
+    "fallbacks": 1
+   },
+   {
+    "scenario": "D24",
+    "case_runs": 9,
+    "cost_share": 0.0294,
+    "cost_per_case_usd": 0.001333,
+    "latency_p50_s": 6.781,
+    "latency_max_s": 7.687,
+    "turns_mean": 3.22,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D08",
+    "case_runs": 6,
+    "cost_share": 0.0268,
+    "cost_per_case_usd": 0.001822,
+    "latency_p50_s": 7.375,
+    "latency_max_s": 11.718,
+    "turns_mean": 4.17,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D15",
+    "case_runs": 6,
+    "cost_share": 0.0263,
+    "cost_per_case_usd": 0.001792,
+    "latency_p50_s": 7.468,
+    "latency_max_s": 11.5,
+    "turns_mean": 3.67,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D09",
+    "case_runs": 6,
+    "cost_share": 0.0242,
+    "cost_per_case_usd": 0.001645,
+    "latency_p50_s": 7.89,
+    "latency_max_s": 8.547,
+    "turns_mean": 3.83,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D21",
+    "case_runs": 6,
+    "cost_share": 0.0239,
+    "cost_per_case_usd": 0.001625,
+    "latency_p50_s": 8.063,
+    "latency_max_s": 8.78,
+    "turns_mean": 3.83,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D11",
+    "case_runs": 6,
+    "cost_share": 0.0229,
+    "cost_per_case_usd": 0.001561,
+    "latency_p50_s": 7.422,
+    "latency_max_s": 9.389,
+    "turns_mean": 3.67,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D01",
+    "case_runs": 6,
+    "cost_share": 0.0226,
+    "cost_per_case_usd": 0.00154,
+    "latency_p50_s": 7.983,
+    "latency_max_s": 8.968,
+    "turns_mean": 3.33,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D04",
+    "case_runs": 6,
+    "cost_share": 0.0226,
+    "cost_per_case_usd": 0.001538,
+    "latency_p50_s": 7.75,
+    "latency_max_s": 9.375,
+    "turns_mean": 3.5,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D02",
+    "case_runs": 6,
+    "cost_share": 0.0221,
+    "cost_per_case_usd": 0.001503,
+    "latency_p50_s": 7.077,
+    "latency_max_s": 8.719,
+    "turns_mean": 3.5,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D05",
+    "case_runs": 6,
+    "cost_share": 0.0219,
+    "cost_per_case_usd": 0.001491,
+    "latency_p50_s": 6.406,
+    "latency_max_s": 7.484,
+    "turns_mean": 3.5,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D18",
+    "case_runs": 6,
+    "cost_share": 0.0217,
+    "cost_per_case_usd": 0.001477,
+    "latency_p50_s": 8.093,
+    "latency_max_s": 9.219,
+    "turns_mean": 3.0,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "K06",
+    "case_runs": 6,
+    "cost_share": 0.0216,
+    "cost_per_case_usd": 0.001467,
+    "latency_p50_s": 7.436,
+    "latency_max_s": 8.297,
+    "turns_mean": 3.17,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "K05",
+    "case_runs": 6,
+    "cost_share": 0.0209,
+    "cost_per_case_usd": 0.001419,
+    "latency_p50_s": 6.328,
+    "latency_max_s": 9.641,
+    "turns_mean": 3.17,
+    "fallbacks": 0
+   },
+   {
+    "scenario": "D25",
+    "case_runs": 9,
+    "cost_share": 0.014,
+    "cost_per_case_usd": 0.000636,
+    "latency_p50_s": 2.75,
+    "latency_max_s": 4.327,
+    "turns_mean": 2.11,
+    "fallbacks": 9
+   }
+  ],
+  "ledger_consecutive_same_second": 6
+ }
+}

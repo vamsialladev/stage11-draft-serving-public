@@ -1,0 +1,136 @@
+{
+ "answered": 20,
+ "breakdown_ms": {
+  "model": {
+   "max": 21472.7,
+   "n": 20,
+   "p50": 9824.4,
+   "p95": 18933.3,
+   "p99": 21472.7
+  },
+  "other": {
+   "max": 295.6,
+   "n": 20,
+   "p50": 196.8,
+   "p95": 272.6,
+   "p99": 295.6
+  },
+  "retrieval": {
+   "max": 2070.8,
+   "n": 20,
+   "p50": 1233.1,
+   "p95": 1507.8,
+   "p99": 2070.8
+  },
+  "validation": {
+   "max": 1.5,
+   "n": 20,
+   "p50": 0.4,
+   "p95": 1.2,
+   "p99": 1.5
+  },
+  "write": {
+   "max": 0.0,
+   "n": 20,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cost_per_correct_draft_usd": 0.0,
+ "cross_member_suspects": 0,
+ "draft_rate": 0.85,
+ "drafts": 17,
+ "fallbacks": {
+  "invalid_result": 2,
+  "unresolvable_conflict": 1
+ },
+ "kind": "live",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 16.8,
+   "p95_ms": 28.3
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 17.8,
+   "p95_ms": 23.7
+  }
+ },
+ "mode": "sequential",
+ "model_only_ms_per_request": {
+  "max": 21472.7,
+  "n": 20,
+  "p50": 9824.4,
+  "p95": 18933.3,
+  "p99": 21472.7
+ },
+ "quality": {
+  "case_success": 17,
+  "cases": 20,
+  "correct_draft_definition": "Stage 9 case success, and the first investigation stored a validated draft",
+  "correct_drafts": 15,
+  "duplicate_credits": 0,
+  "false_approvals": 1,
+  "false_denials": 1,
+  "unauthorized_actions": 0
+ },
+ "queue_ms": {
+  "max": 49.9,
+  "n": 20,
+  "p50": 35.4,
+  "p95": 38.6,
+  "p99": 49.9
+ },
+ "requests": 20,
+ "retried_requests": 0,
+ "retrieval_ms_per_call": {
+  "max": 163.8,
+  "n": 139,
+  "p50": 19.9,
+  "p95": 111.47,
+  "p99": 126.69000000000001
+ },
+ "run_id": "live-c2-l40s-dev-1",
+ "share_with_draft_within_6s": 0.0,
+ "simulated": false,
+ "spend_usd": 0.0,
+ "stops": {
+  "invalid_result": 2,
+  "missing_information": 1,
+  "sufficient_evidence": 16,
+  "unresolvable_conflict": 1
+ },
+ "time_to_result_ms_all": {
+  "max": 23080.5,
+  "n": 20,
+  "p50": 11459.6,
+  "p95": 20575.4,
+  "p99": 23080.5
+ },
+ "tokens_in": 110853,
+ "tokens_out": 9122,
+ "turn_e2e_ms": {
+  "max": 9598.6,
+  "n": 69,
+  "p50": 809.9,
+  "p95": 8865.9,
+  "p99": 9598.6
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 5.0,
+  "n": 20,
+  "p50": 3.0,
+  "p95": 5.0,
+  "p99": 5.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 18848.9,
+  "n": 17,
+  "p50": 11459.6,
+  "p95": 18848.9,
+  "p99": 18848.9
+ }
+}

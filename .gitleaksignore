@@ -1,0 +1,8 @@
+# Verified false positives, by exact fingerprint (commit:file:rule:line), 2026-11-28. Each line in
+# eval/stage9-pin.json is a Stage 9 file path containing "api" next to that file's SHA-256 (64 hex), which matches
+# gitleaks' generic-api-key rule. They are file hashes, not secrets (docs/verification-log.md, row 69). Anything else,
+# including a new finding on another line or in another commit, still fails the scan.
+a46e1b6f360c85eb2b28a4876a55bbeb0d132e5f:eval/stage9-pin.json:generic-api-key:14
+a46e1b6f360c85eb2b28a4876a55bbeb0d132e5f:eval/stage9-pin.json:generic-api-key:28
+a46e1b6f360c85eb2b28a4876a55bbeb0d132e5f:eval/stage9-pin.json:generic-api-key:117
+a46e1b6f360c85eb2b28a4876a55bbeb0d132e5f:eval/stage9-pin.json:generic-api-key:120

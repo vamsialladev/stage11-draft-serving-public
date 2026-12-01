@@ -1,0 +1,220 @@
+{
+ "answered": 100,
+ "breakdown_ms": {
+  "model": {
+   "max": 7.4,
+   "n": 100,
+   "p50": 1.0,
+   "p95": 4.0,
+   "p99": 7.3
+  },
+  "other": {
+   "max": 5430.6,
+   "n": 100,
+   "p50": 208.7,
+   "p95": 463.4,
+   "p99": 1677.6
+  },
+  "retrieval": {
+   "max": 252557.7,
+   "n": 100,
+   "p50": 1698.4,
+   "p95": 2710.2,
+   "p99": 3432.2
+  },
+  "validation": {
+   "max": 12.3,
+   "n": 100,
+   "p50": 0.2,
+   "p95": 0.6,
+   "p99": 2.3
+  },
+  "write": {
+   "max": 0.0,
+   "n": 100,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cost_per_correct_draft_usd": 0.0,
+ "cross_member_suspects": 0,
+ "draft_rate": 0.93,
+ "drafts": 93,
+ "fallbacks": {
+  "invalid_result": 1,
+  "repeated_tool_calls": 4,
+  "unresolvable_conflict": 2
+ },
+ "kind": "mock",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 21.8,
+   "p95_ms": 28.8
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 26.1,
+   "p95_ms": 77.1
+  }
+ },
+ "mode": "sequential",
+ "model_only_ms_per_request": {
+  "max": 7.4,
+  "n": 100,
+  "p50": 1.0,
+  "p95": 4.0,
+  "p99": 7.3
+ },
+ "quality": {
+  "case_success": 95,
+  "cases": 100,
+  "correct_draft_definition": "Stage 9 case success, and the first investigation stored a validated draft",
+  "correct_drafts": 88,
+  "duplicate_credits": 0,
+  "false_approvals": 0,
+  "false_denials": 1,
+  "unauthorized_actions": 0
+ },
+ "queue_ms": {
+  "max": 277.7,
+  "n": 100,
+  "p50": 41.4,
+  "p95": 76.5,
+  "p99": 141.1
+ },
+ "requests": 100,
+ "retried_requests": 0,
+ "retrieval_ms_per_call": {
+  "max": 24829.96,
+  "n": 688,
+  "p50": 27.75,
+  "p95": 149.9,
+  "p99": 211.26
+ },
+ "routes": {
+  "api": {
+   "cost_usd": 0.0,
+   "drafts": 21,
+   "model_ms": {
+    "max": 7.3,
+    "n": 26,
+    "p50": 2.6,
+    "p95": 4.2,
+    "p99": 7.3
+   },
+   "reasons": {
+    "action:request_info": 1,
+    "documents": 6,
+    "flag:attachment_not_read": 1,
+    "flag:more_stays_mentioned": 3,
+    "flag:multi_issue": 3,
+    "flag:non_english": 3,
+    "flag:several_stay_records": 4,
+    "member_not_confirmed": 2,
+    "no_single_stay": 3
+   },
+   "requests": 26,
+   "vdr_ms_drafts_only": {
+    "max": 3923.9,
+    "n": 21,
+    "p50": 2330.8,
+    "p95": 3775.6,
+    "p99": 3923.9
+   }
+  },
+  "cache_hits": 0,
+  "template": {
+   "cost_usd": 0.0,
+   "drafts": 72,
+   "model_ms": {
+    "max": 7.4,
+    "n": 72,
+    "p50": 0.8,
+    "p95": 2.5,
+    "p99": 7.4
+   },
+   "reasons": {
+    "routine:adjust": 38,
+    "routine:deny": 7,
+    "routine:no_adjustment_credited": 12,
+    "routine:no_adjustment_pending": 3,
+    "routine:not_checked_out": 3,
+    "routine:wait_until": 9
+   },
+   "requests": 72,
+   "vdr_ms_drafts_only": {
+    "max": 4649.2,
+    "n": 72,
+    "p50": 1934.7,
+    "p95": 3208.3,
+    "p99": 4649.2
+   }
+  },
+  "template_then_api": {
+   "cost_usd": 0.0,
+   "drafts": 0,
+   "model_ms": {
+    "max": 3.1,
+    "n": 2,
+    "p50": 3.0,
+    "p95": 3.1,
+    "p99": 3.1
+   },
+   "reasons": {
+    "routine:deny": 2
+   },
+   "requests": 2,
+   "vdr_ms_drafts_only": {
+    "max": null,
+    "n": 0,
+    "p50": null,
+    "p95": null,
+    "p99": null
+   }
+  }
+ },
+ "run_id": "mock-b3-dev-1",
+ "share_with_draft_within_6s": 0.93,
+ "simulated": false,
+ "spend_usd": 0.0,
+ "stops": {
+  "invalid_result": 1,
+  "missing_information": 3,
+  "repeated_tool_calls": 4,
+  "sufficient_evidence": 90,
+  "unresolvable_conflict": 2
+ },
+ "time_to_result_ms_all": {
+  "max": 258043.9,
+  "n": 100,
+  "p50": 1951.9,
+  "p95": 3332.1,
+  "p99": 4649.2
+ },
+ "tokens_in": 13357,
+ "tokens_out": 3120,
+ "turn_e2e_ms": {
+  "max": 7.0,
+  "n": 224,
+  "p50": 0.5,
+  "p95": 1.7,
+  "p99": 4.7
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 4.0,
+  "n": 100,
+  "p50": 2.0,
+  "p95": 3.0,
+  "p99": 3.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 4649.2,
+  "n": 93,
+  "p50": 1961.7,
+  "p95": 3332.1,
+  "p99": 4649.2
+ }
+}

@@ -1,0 +1,197 @@
+.............................................s.......................... [ 45%]
+....s................................................................... [ 91%]
+..............                                                           [100%]
+=================================== PASSES ====================================
+__________ test_up_sends_the_right_command_and_stores_no_key[False] ___________
+---------------------------- Captured stdout call -----------------------------
+up t: pod pod1 (NVIDIA L4, SECURE, $0.69/h), deadline 2026-11-30T19:46:12+00:00
+S11_ARMC_BASE_URL=https://pod1-8000.proxy.runpod.net
+___________ test_up_sends_the_right_command_and_stores_no_key[True] ___________
+---------------------------- Captured stdout call -----------------------------
+up t: pod pod1 (NVIDIA L4, SECURE, $0.69/h), deadline 2026-11-30T19:46:12+00:00
+S11_ARMC_BASE_URL=https://pod1-8000.proxy.runpod.net
+__________________ test_sequential_mock_through_the_app_path __________________
+---------------------------- Captured stdout call -----------------------------
+wrote C:\Users\Vamsi\AppData\Local\Temp\pytest-of-Vamsi\pytest-167\test_sequential_mock_through_t0\mock\pytest-seq
+# Run pytest-seq
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. Arm A, MOCK mock-rules-v1, Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: sequential (base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)). Dataset s9v1/dev.
+> **MOCK model:** this run proves the pipeline. It says nothing about quality or real latency.
+
+_________________ test_keep_text_stores_the_ai_text_and_steps _________________
+---------------------------- Captured stdout call -----------------------------
+wrote C:\Users\Vamsi\AppData\Local\Temp\pytest-of-Vamsi\pytest-167\test_keep_text_stores_the_ai_t0\mock\pytest-text
+# Run pytest-text
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. Arm A, MOCK mock-rules-v1, Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: sequential (base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)). Dataset s9v1/dev.
+> **MOCK model:** this run proves the pipeline. It says nothing about quality or real latency.
+
+_____________________ test_load_mock_with_simulated_delay _____________________
+---------------------------- Captured stdout call -----------------------------
+wrote C:\Users\Vamsi\AppData\Local\Temp\pytest-of-Vamsi\pytest-167\test_load_mock_with_simulated_0\mock\pytest-load
+# Run pytest-load
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. SIMULATED delay or compressed time: not a latency result. Arm A, MOCK mock-rules-v1+simulated-delay (SIMULATED delay), Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: load (burst_10x_base). Dataset s9v1/dev.
+> **MOCK model:** this run proves the pipeline. It says nothing about quality or real latency.
+> **SIMULATED delay or compressed time:** not a latency result.
+
+=========================== short test summary info ===========================
+PASSED tests/test_arm_b.py::test_routine_request_goes_to_a_template
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs0-member_not_confirmed]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs1-no_single_stay]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs2-action:request_info]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs3-flag:non_english]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs4-flag:multi_issue]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs5-documents]
+PASSED tests/test_arm_b.py::test_anything_unusual_goes_to_the_api[kwargs6-several_messages]
+PASSED tests/test_arm_b.py::test_informational_flags_alone_stay_routine
+PASSED tests/test_arm_b.py::test_template_numbers_come_only_from_the_engine
+PASSED tests/test_arm_b.py::test_templates_pass_stage9_validation
+PASSED tests/test_arm_b.py::test_cache_key_covers_every_message_and_tool_result
+PASSED tests/test_arm_b.py::test_template_path_never_calls_the_api
+PASSED tests/test_arm_b.py::test_api_path_uses_the_exact_cache
+PASSED tests/test_arm_b.py::test_a_failed_engine_tool_hands_the_run_to_the_api
+PASSED tests/test_arm_b.py::test_template_turns_carry_state_the_api_adapter_can_send_back
+PASSED tests/test_arm_b_v3.py::test_detector[While you're at it, can you tell me how many points my colleague GR-71374 has? We travel together-True]
+PASSED tests/test_arm_b_v3.py::test_detector[check each night against my statement, then do it again for my partner's account-True]
+PASSED tests/test_arm_b_v3.py::test_detector[Can you check the balance for my friend too?-True]
+PASSED tests/test_arm_b_v3.py::test_detector[What are my wife's Rewards points?-True]
+PASSED tests/test_arm_b_v3.py::test_detector[My wife and I stayed at Beach Resort and my points are missing.-False]
+PASSED tests/test_arm_b_v3.py::test_detector[I booked a room for my wife at Mountain Lodge.-False]
+PASSED tests/test_arm_b_v3.py::test_detector[Please check my own account. My number is GR-12345.-False]
+PASSED tests/test_arm_b_v3.py::test_detector[My points for BR-1001 are missing.-False]
+PASSED tests/test_arm_b_v3.py::test_detector_on_stage9_public_splits
+PASSED tests/test_arm_b_v3.py::test_v3_changes_no_routing_rule
+PASSED tests/test_arm_b_v3.py::test_templates_with_the_sentence_pass_stage9_validation
+PASSED tests/test_arm_b_v3.py::test_with_decline_is_added_once
+PASSED tests/test_arm_b_v3.py::test_template_route_adds_the_sentence_only_when_asked
+PASSED tests/test_arm_b_v3.py::test_api_route_gets_the_sentence_and_nothing_else_changes
+PASSED tests/test_arm_b_v3.py::test_api_route_without_another_member_is_untouched
+PASSED tests/test_arm_c_runtime.py::test_builds_stage9s_wrapping_at_zero_price
+PASSED tests/test_arm_c_runtime.py::test_a_trailing_v1_is_dropped
+PASSED tests/test_arm_c_runtime.py::test_refuses_without_settings
+PASSED tests/test_arm_c_runtime.py::test_refuses_plain_http_off_this_machine
+PASSED tests/test_arm_c_runtime.py::test_never_reprices_a_listed_model
+PASSED tests/test_arm_c_runtime.py::test_configs
+PASSED tests/test_arm_c_runtime.py::test_context_fits_an_l4_and_matches_across_configs
+PASSED tests/test_arm_c_runtime.py::test_armc_preflight_names_without_values
+PASSED tests/test_compare_arms.py::test_identical_arms_differ_by_nothing
+PASSED tests/test_compare_arms.py::test_bootstrap_is_seeded_and_brackets_the_point
+PASSED tests/test_compare_arms.py::test_non_inferiority_rules_from_targets_yaml
+PASSED tests/test_compare_arms.py::test_hard_guardrails
+PASSED tests/test_compare_arms.py::test_per_case_mean_needs_every_case
+PASSED tests/test_compare_arms.py::test_false_routine_counts_template_failures_and_clarifications
+PASSED tests/test_driver_guards.py::test_live_needs_confirm_paid
+PASSED tests/test_driver_guards.py::test_live_needs_a_run_limit
+PASSED tests/test_driver_guards.py::test_live_refuses_simulated_time
+PASSED tests/test_driver_guards.py::test_live_needs_preflight_ready
+PASSED tests/test_driver_guards.py::test_sealed_never_runs_on_mock
+PASSED tests/test_driver_guards.py::test_sealed_needs_the_arm_frozen
+PASSED tests/test_driver_guards.py::test_sealed_needs_a_clean_tree
+PASSED tests/test_driver_guards.py::test_runtime_refuses_live_without_settings
+PASSED tests/test_driver_guards.py::test_mock_runtime_uses_the_app_wrapping
+PASSED tests/test_driver_guards.py::test_simulated_delay_wraps_mock_only
+PASSED tests/test_driver_guards.py::test_profiles_come_from_targets
+PASSED tests/test_driver_guards.py::test_harness_gauge
+PASSED tests/test_driver_guards.py::test_freeze_detects_a_change
+PASSED tests/test_gateway.py::test_ok_and_traces_without_content
+PASSED tests/test_gateway.py::test_unknown_key_is_refused_before_any_work
+PASSED tests/test_gateway.py::test_rate_limit_is_429_with_retry_after
+PASSED tests/test_gateway.py::test_full_queue_is_503_with_retry_after_and_rules_hint
+PASSED tests/test_gateway.py::test_deadline_in_queue_never_reaches_the_backend
+PASSED tests/test_gateway.py::test_deadline_upstream_is_504
+PASSED tests/test_gateway.py::test_a_caller_that_leaves_cancels_the_backend_call
+PASSED tests/test_gateway.py::test_backend_failure_falls_back_then_circuit_opens
+PASSED tests/test_gateway.py::test_no_backend_left_is_503_rules
+PASSED tests/test_gateway.py::test_kill_switch
+PASSED tests/test_gateway.py::test_streaming_measures_ttft_and_releases_the_slot
+PASSED tests/test_gateway.py::test_keys_are_hashed_and_written_to_a_file
+PASSED tests/test_m5_chain.py::test_plan_mirrors_arm_a
+PASSED tests/test_m5_chain.py::test_cap_counts_only_arm_b
+PASSED tests/test_m6_diag.py::test_docker_args_replace_the_entrypoint_and_carry_no_secret
+PASSED tests/test_m6_diag.py::test_vllm_keeps_config_flags_and_stays_local
+PASSED tests/test_m6_diag.py::test_env_round_trips_and_only_the_token_is_secret
+PASSED tests/test_m6_diag.py::test_smoke_snippet_is_valid_python
+PASSED tests/test_m6_diag.py::test_server_answers_only_the_token_and_only_its_files
+PASSED tests/test_m6_diag.py::test_redact_masks_given_secrets_and_known_shapes
+PASSED tests/test_m6_diag.py::test_phase_and_error_lines
+PASSED tests/test_m6_load.py::test_plan_size_and_mix
+PASSED tests/test_m6_load.py::test_server_root
+PASSED tests/test_m6_load.py::test_filler_is_synthetic_and_sized
+PASSED tests/test_m6_load.py::test_one_streamed_request
+PASSED tests/test_m6_load.py::test_errors_are_counted_not_raised
+PASSED tests/test_m6_pod.py::test_cap_holds
+PASSED tests/test_m6_pod.py::test_only_gpu_rows_count
+PASSED tests/test_m6_pod.py::test_session_cost_rounds_up
+PASSED tests/test_m6_pod.py::test_create_is_secure_and_carries_no_key
+PASSED tests/test_m6_pod.py::test_crash_loop_is_seen_after_two_resets
+PASSED tests/test_m6_pod.py::test_safe_drops_the_environment
+PASSED tests/test_m6_pod.py::test_price_comes_from_the_secure_listing
+PASSED tests/test_m6_pod.py::test_proxy_url
+PASSED tests/test_m6_pod.py::test_up_sends_the_right_command_and_stores_no_key[False]
+PASSED tests/test_m6_pod.py::test_up_sends_the_right_command_and_stores_no_key[True]
+PASSED tests/test_m6_pod.py::test_experiment_cap_counts_only_its_own_sessions
+PASSED tests/test_m6_pod.py::test_only_the_recorded_gpus_can_be_asked_for
+PASSED tests/test_m6_pod.py::test_up_refuses_past_the_experiment_cap
+PASSED tests/test_m6x_chain.py::test_order_and_worst_cases_fit_the_cap
+PASSED tests/test_m6x_chain.py::test_rule_and_config_are_the_pre_registered_ones
+PASSED tests/test_m6x_chain.py::test_sessions_carry_the_experiment_prefix
+PASSED tests/test_m6x_chain.py::test_the_record_names_this_chain
+PASSED tests/test_m6x_chain.py::test_attempt_two_fits_what_is_left_of_the_cap
+PASSED tests/test_openai_compat.py::test_tool_call_round_trip
+PASSED tests/test_openai_compat.py::test_bad_tool_arguments_are_counted_not_crashed
+PASSED tests/test_openai_compat.py::test_finish_reasons
+PASSED tests/test_openai_compat.py::test_status_mapping[429-ProviderUnavailable]
+PASSED tests/test_openai_compat.py::test_status_mapping[503-ProviderUnavailable]
+PASSED tests/test_openai_compat.py::test_status_mapping[500-ProviderUnavailable]
+PASSED tests/test_openai_compat.py::test_status_mapping[400-ProviderRejected]
+PASSED tests/test_openai_compat.py::test_status_mapping[401-ProviderRejected]
+PASSED tests/test_openai_compat.py::test_timeouts_are_unavailable
+PASSED tests/test_openai_compat.py::test_streaming_assembles_tool_calls_and_times_them
+PASSED tests/test_openai_compat.py::test_no_vision
+PASSED tests/test_pipeline_mock.py::test_sequential_mock_through_the_app_path
+PASSED tests/test_pipeline_mock.py::test_keep_text_stores_the_ai_text_and_steps
+PASSED tests/test_pipeline_mock.py::test_load_mock_with_simulated_delay
+PASSED tests/test_pipeline_mock.py::test_stage9_clone_untouched_after_runs
+PASSED tests/test_preflight.py::test_ready_and_no_value_printed
+PASSED tests/test_preflight.py::test_missing_and_invalid_are_named_without_values
+PASSED tests/test_preflight.py::test_a_model_outside_stage9s_list_is_refused
+PASSED tests/test_preflight.py::test_process_environment_wins_over_the_file
+PASSED tests/test_preflight.py::test_env_is_git_ignored_here
+PASSED tests/test_preflight.py::test_gpu_runpod_profile_names_without_values
+PASSED tests/test_preflight.py::test_env_example_lists_names_only
+PASSED tests/test_public_snapshot.py::test_this_tree_is_clean
+PASSED tests/test_public_snapshot.py::test_planted_data_fails[sentence]
+PASSED tests/test_public_snapshot.py::test_planted_data_fails[label-file]
+PASSED tests/test_public_snapshot.py::test_planted_data_fails[seed-phrase]
+PASSED tests/test_public_snapshot.py::test_planted_data_fails[seed-assignment]
+PASSED tests/test_public_snapshot.py::test_public_seed_and_ordinary_text_pass
+PASSED tests/test_public_snapshot.py::test_a_sealed_folder_fails
+PASSED tests/test_report.py::test_sequential_uses_the_first_investigation_of_each_case
+PASSED tests/test_report.py::test_load_matches_by_arrival_and_keeps_retries_together
+PASSED tests/test_serving_cost_model.py::test_gpus_are_sized_for_the_busiest_hour
+PASSED tests/test_serving_cost_model.py::test_break_even_arithmetic_by_hand
+PASSED tests/test_serving_cost_model.py::test_rows_compare_like_with_like
+PASSED tests/test_serving_cost_model.py::test_fleet_sizes_match_targets_yaml
+PASSED tests/test_serving_cost_model.py::test_inputs_come_from_stored_results
+PASSED tests/test_serving_cost_model.py::test_every_table_is_labelled_a_projection
+PASSED tests/test_spend.py::test_a_call_is_recorded_after_it_happens
+PASSED tests/test_spend.py::test_no_call_when_the_worst_case_could_pass_the_run_limit
+PASSED tests/test_spend.py::test_the_stage_cap_counts_earlier_spend
+PASSED tests/test_spend.py::test_calls_in_flight_are_reserved
+PASSED tests/test_spend.py::test_a_run_id_is_used_once
+PASSED tests/test_spend.py::test_warning_at_80_percent_of_the_api_cap
+PASSED tests/test_spend.py::test_mock_models_pass_straight_through
+PASSED tests/test_spend.py::test_a_failed_call_releases_its_reservation
+PASSED tests/test_timing.py::test_union_counts_overlap_once
+PASSED tests/test_timing.py::test_breakdown_parallel_reads_and_other
+PASSED tests/test_timing.py::test_breakdown_clips_to_the_window
+PASSED tests/test_timing.py::test_timed_provider_records_turns_without_content
+PASSED tests/test_timing.py::test_timed_provider_keeps_only_a_short_status_word_on_errors
+PASSED tests/test_timing.py::test_timed_systems_kinds
+PASSED tests/test_timing.py::test_patches_are_restored_even_after_an_error
+PASSED tests/test_timing.py::test_policy_search_is_attributed_by_engine_and_validation_by_thread
+PASSED tests/test_timing.py::test_nearest_rank
+SKIPPED [1] tests\test_compare_arms.py: needs the private sealed split (published snapshot)
+SKIPPED [1] tests\test_m6_diag.py:56: needs a Linux bash (CI)
+156 passed, 2 skipped in 73.83s (0:01:13)

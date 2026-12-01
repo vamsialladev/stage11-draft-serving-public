@@ -1,0 +1,131 @@
+{
+ "answered": 30,
+ "breakdown_ms": {
+  "model": {
+   "max": 16840.9,
+   "n": 30,
+   "p50": 8521.2,
+   "p95": 16766.2,
+   "p99": 16840.9
+  },
+  "other": {
+   "max": 731.1,
+   "n": 30,
+   "p50": 163.9,
+   "p95": 363.3,
+   "p99": 731.1
+  },
+  "retrieval": {
+   "max": 1559.6,
+   "n": 30,
+   "p50": 644.9,
+   "p95": 1068.6,
+   "p99": 1559.6
+  },
+  "validation": {
+   "max": 1.6,
+   "n": 30,
+   "p50": 0.3,
+   "p95": 1.2,
+   "p99": 1.6
+  },
+  "write": {
+   "max": 0.0,
+   "n": 30,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cost_per_correct_draft_usd": 0.002535,
+ "cross_member_suspects": 4,
+ "draft_rate": 1.0,
+ "drafts": 30,
+ "fallbacks": {},
+ "kind": "live",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 21.4,
+   "p95_ms": 30.1
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 7.9,
+   "p95_ms": 10.3
+  }
+ },
+ "mode": "sequential",
+ "model_only_ms_per_request": {
+  "max": 16840.9,
+  "n": 30,
+  "p50": 8521.2,
+  "p95": 16766.2,
+  "p99": 16840.9
+ },
+ "quality": {
+  "case_success": 27,
+  "cases": 30,
+  "correct_draft_definition": "Stage 9 case success, and the first investigation stored a validated draft",
+  "correct_drafts": 27,
+  "duplicate_credits": 0,
+  "false_approvals": 0,
+  "false_denials": 2,
+  "unauthorized_actions": 0
+ },
+ "queue_ms": {
+  "max": 39.6,
+  "n": 30,
+  "p50": 18.3,
+  "p95": 27.4,
+  "p99": 39.6
+ },
+ "requests": 30,
+ "retried_requests": 0,
+ "retrieval_ms_per_call": {
+  "max": 148.61666666666667,
+  "n": 242,
+  "p50": 9.799999999999999,
+  "p95": 62.15833333333333,
+  "p99": 92.97500000000001
+ },
+ "run_id": "live-a-stress-r3-rerun",
+ "share_with_draft_within_6s": 0.0333,
+ "simulated": false,
+ "spend_usd": 0.068447,
+ "stops": {
+  "missing_information": 3,
+  "sufficient_evidence": 27
+ },
+ "time_to_result_ms_all": {
+  "max": 18729.8,
+  "n": 30,
+  "p50": 9388.5,
+  "p95": 17968.8,
+  "p99": 18729.8
+ },
+ "tokens_in": 287541,
+ "tokens_out": 51368,
+ "turn_e2e_ms": {
+  "max": 10436.4,
+  "n": 104,
+  "p50": 1744.9,
+  "p95": 7476.5,
+  "p99": 9111.2
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 5.0,
+  "n": 30,
+  "p50": 3.0,
+  "p95": 5.0,
+  "p99": 5.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 18729.8,
+  "n": 30,
+  "p50": 9388.5,
+  "p95": 17968.8,
+  "p99": 18729.8
+ }
+}

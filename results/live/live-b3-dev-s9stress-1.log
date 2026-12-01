@@ -1,0 +1,146 @@
+{"command_exit": 0, "started_utc": "2026-11-30T12:32:18.570522+00:00", "ended_utc": "2026-11-30T12:36:28.176763+00:00", "waited_for_quiet_s": 60, "finished": true, "cpu_samples": 49, "cpu_pct_p50": 33.7, "cpu_pct_max": 47.5, "busy_share": 0.0, "power_events": [], "flagged": false, "flag_reasons": []}
+ File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: database is locked
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\projects\project1\stage11-draft-serving\s11\journey.py", line 104, in _timed_handler
+    self._original(s, job)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\app\services\job_handlers.py", line 138, in investigate
+    assisted.run_investigation_job(s, case_id, _requester(s, job), systems, runtime)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\app\services\assisted.py", line 257, in run_investigation_job
+    investigate_case(s, who, case, systems, runtime)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\app\services\assisted.py", line 246, in investigate_case
+    conventional.investigate_case(s, jobs.SYSTEM, case, systems)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\app\services\conventional.py", line 409, in investigate_case
+    citations=_citations(s, case, (*reason_refs, *result.policy_refs)),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\app\services\conventional.py", line 273, in _citations
+    cited = policies.excerpt(s, case.customer_id, ref.policy_id, ref.version, ref.section)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\app\services\policies.py", line 171, in excerpt
+    found = s.execute(query).first()
+            ^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2418, in _execute_internal
+    ) = compile_state_cls.orm_pre_session_exec(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\context.py", line 597, in orm_pre_session_exec
+    session._autoflush()
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 3282, in _autoflush
+    raise e.with_traceback(sys.exc_info()[2])
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 3271, in _autoflush
+    self.flush()
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4626, in flush
+    self._flush(objects)
+  File "<sqlalchemy generated warned() wrapper for sqlalchemy.orm.session.Session._flush>", line 2, in _flush
+    return target(fn, self, objects=objects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4769, in _flush
+    with util.safe_reraise():
+         ^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4730, in _flush
+    flush_context.execute()
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 467, in execute
+    rec.execute(self)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 643, in execute
+    util.preloaded.orm_persistence._save_obj(
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 92, in _save_obj
+    _emit_insert_statements(
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1250, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.OperationalError) database is locked
+[SQL: INSERT INTO case_evidence (case_id, kind, source_ref, snapshot, attached_by, attached_at_utc, sim_time_utc) VALUES (?, ?, ?, ?, ?, ?, ?)]
+[parameters: (20, 'consolidated', 'BR-3299', '{"member": {"member_number": "GR-55907", "first_name": "Felix", "last_name": "Brennan", "email": "felix.brennan@mail.test", "phone": "+1 395 555 0154 ... (1211 characters truncated) ... ": 1}, {"stay_id": "BR-3299", "property": "beach-resort", "arrival_date": "2026-03-06", "nights": 1}], "checkout_day": "2026-03-07", "documents": []}', 'system-worker', '2026-11-30T12:35:25Z', '2026-06-01T18:03:00Z')]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\app\worker.py", line 108, in _run
+    handler(s, job)
+  File "C:\projects\project1\stage11-draft-serving\s11\journey.py", line 110, in _timed_handler
+    self._record(s, job, start, end, error)
+  File "C:\projects\project1\stage11-draft-serving\s11\journey.py", line 117, in _record
+    case = s.get(Case, case_id)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 3934, in get
+    return self._get_impl(
+           ^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4091, in _get_impl
+    instance = self._identity_lookup(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 3230, in _identity_lookup
+    return_value = loading.get_from_identity(self, mapper, key, passive)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\loading.py", line 487, in get_from_identity
+    state._load_expired(state, passive)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\state.py", line 833, in _load_expired
+    self.manager.expired_attribute_loader(self, toload, passive)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\loading.py", line 1700, in _load_scalar_attributes
+    result = _load_on_ident(
+             ^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\loading.py", line 518, in _load_on_ident
+    return _load_on_pk_identity(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\loading.py", line 702, in _load_on_pk_identity
+    session.execute(
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2432, in _execute_internal
+    conn = self._connection_for_bind(bind)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2255, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction._connection_for_bind>", line 2, in _connection_for_bind
+    return target(fn, self, bind, execution_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 101, in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+  File "C:\projects\project1\stage11-draft-serving\vendor\stage9\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 988, in _raise_for_prerequisite_state
+    raise sa_exc.PendingRollbackError(
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.OperationalError) database is locked
+[SQL: INSERT INTO case_evidence (case_id, kind, source_ref, snapshot, attached_by, attached_at_utc, sim_time_utc) VALUES (?, ?, ?, ?, ?, ?, ?)]
+[parameters: (20, 'consolidated', 'BR-3299', '{"member": {"member_number": "GR-55907", "first_name": "Felix", "last_name": "Brennan", "email": "felix.brennan@mail.test", "phone": "+1 395 555 0154 ... (1211 characters truncated) ... ": 1}, {"stay_id": "BR-3299", "property": "beach-resort", "arrival_date": "2026-03-06", "nights": 1}], "checkout_day": "2026-03-07", "documents": []}', 'system-worker', '2026-11-30T12:35:25Z', '2026-06-01T18:03:00Z')]
+(Background on this error at: https://sqlalche.me/e/21/e3q8) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+  20/30 cases
+  30/30 cases
+wrote results\live\live-b3-dev-s9stress-1
+# Run live-b3-dev-s9stress-1
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. Arm B, ARM B (templates + exact cache) over LIVE claude-haiku-5-5, Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: sequential (base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)). Dataset s9v1/stress.
+

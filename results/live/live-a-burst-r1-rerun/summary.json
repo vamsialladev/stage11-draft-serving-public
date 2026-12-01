@@ -1,0 +1,129 @@
+{
+ "answered": 32,
+ "breakdown_ms": {
+  "model": {
+   "max": 12500.9,
+   "n": 32,
+   "p50": 8191.5,
+   "p95": 10809.4,
+   "p99": 12500.9
+  },
+  "other": {
+   "max": 197.1,
+   "n": 32,
+   "p50": 143.3,
+   "p95": 174.6,
+   "p99": 197.1
+  },
+  "retrieval": {
+   "max": 840.1,
+   "n": 32,
+   "p50": 574.5,
+   "p95": 761.3,
+   "p99": 840.1
+  },
+  "validation": {
+   "max": 1.1,
+   "n": 32,
+   "p50": 0.2,
+   "p95": 0.5,
+   "p99": 1.1
+  },
+  "write": {
+   "max": 0.0,
+   "n": 32,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cross_member_suspects": 0,
+ "draft_rate": 0.9688,
+ "drafts": 31,
+ "fallbacks": {
+  "invalid_result": 1
+ },
+ "intake_ms": {
+  "max": 21.8,
+  "n": 32,
+  "p50": 11.1,
+  "p95": 21.1,
+  "p99": 21.8
+ },
+ "kind": "live",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 6.8,
+   "p95_ms": 9.5
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 7.5,
+   "p95_ms": 8.9
+  }
+ },
+ "mode": "load",
+ "model_only_ms_per_request": {
+  "max": 12500.9,
+  "n": 32,
+  "p50": 8191.5,
+  "p95": 10809.4,
+  "p99": 12500.9
+ },
+ "queue_ms": {
+  "max": 12352.1,
+  "n": 32,
+  "p50": 33.7,
+  "p95": 11006.7,
+  "p99": 12352.1
+ },
+ "requests": 32,
+ "retried_requests": 0,
+ "retrieval_ms_per_call": {
+  "max": 70.10000000000001,
+  "n": 213,
+  "p50": 8.85,
+  "p95": 49.31666666666666,
+  "p99": 56.449999999999996
+ },
+ "run_id": "live-a-burst-r1-rerun",
+ "share_with_draft_within_6s": 0.0,
+ "simulated": false,
+ "spend_usd": 0.049615,
+ "stops": {
+  "invalid_result": 1,
+  "sufficient_evidence": 31
+ },
+ "time_to_result_ms_all": {
+  "max": 23897.1,
+  "n": 32,
+  "p50": 9934.8,
+  "p95": 18699.6,
+  "p99": 23897.1
+ },
+ "tokens_in": 278842,
+ "tokens_out": 43363,
+ "turn_e2e_ms": {
+  "max": 6864.5,
+  "n": 109,
+  "p50": 1569.5,
+  "p95": 6021.8,
+  "p99": 6584.4
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 5.0,
+  "n": 32,
+  "p50": 3.0,
+  "p95": 4.0,
+  "p99": 5.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 23897.1,
+  "n": 31,
+  "p50": 9934.8,
+  "p95": 18699.6,
+  "p99": 23897.1
+ }
+}

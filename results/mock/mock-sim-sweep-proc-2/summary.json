@@ -1,0 +1,114 @@
+{
+ "answered": 24,
+ "breakdown_ms": {
+  "model": {
+   "max": 2338.3,
+   "n": 24,
+   "p50": 1489.2,
+   "p95": 1923.1,
+   "p99": 2338.3
+  },
+  "other": {
+   "max": 2747.5,
+   "n": 24,
+   "p50": 819.3,
+   "p95": 2438.0,
+   "p99": 2747.5
+  },
+  "retrieval": {
+   "max": 12380.400000000001,
+   "n": 24,
+   "p50": 3957.5,
+   "p95": 10990.7,
+   "p99": 12380.400000000001
+  },
+  "validation": {
+   "max": 27.5,
+   "n": 24,
+   "p50": 0.4,
+   "p95": 3.2,
+   "p99": 27.5
+  },
+  "write": {
+   "max": 0.0,
+   "n": 24,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cross_member_suspects": 0,
+ "draft_rate": 0.8333,
+ "drafts": 20,
+ "fallbacks": {
+  "invalid_result": 1,
+  "repeated_tool_calls": 2
+ },
+ "intake_ms": {
+  "max": 587.4,
+  "n": 24,
+  "p50": 64.3,
+  "p95": 342.6,
+  "p99": 587.4
+ },
+ "kind": "mock",
+ "mode": "sweep",
+ "model_only_ms_per_request": {
+  "max": 2338.3,
+  "n": 24,
+  "p50": 1489.2,
+  "p95": 1923.1,
+  "p99": 2338.3
+ },
+ "queue_ms": {
+  "max": 1233.3,
+  "n": 24,
+  "p50": 146.3,
+  "p95": 1154.2,
+  "p99": 1233.3
+ },
+ "requests": 24,
+ "retried_requests": 1,
+ "run_id": "mock-sim-sweep-proc-2",
+ "share_with_draft_within_6s": 0.3333,
+ "simulated": true,
+ "spend_usd": 0.0,
+ "stops": {
+  "invalid_result": 1,
+  "missing_information": 1,
+  "none": 1,
+  "repeated_tool_calls": 2,
+  "sufficient_evidence": 19
+ },
+ "time_to_result_ms_all": {
+  "max": 16223.4,
+  "n": 24,
+  "p50": 6437.6,
+  "p95": 15916.9,
+  "p99": 16223.4
+ },
+ "tokens_in": 10304,
+ "tokens_out": 2880,
+ "turn_e2e_ms": {
+  "max": 1092.1,
+  "n": 72,
+  "p50": 506.6,
+  "p95": 840.4,
+  "p99": 1092.1
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 4.0,
+  "n": 24,
+  "p50": 3.0,
+  "p95": 3.0,
+  "p99": 4.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 16223.4,
+  "n": 20,
+  "p50": 6437.6,
+  "p95": 13391.5,
+  "p99": 16223.4
+ }
+}

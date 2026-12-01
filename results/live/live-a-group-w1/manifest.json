@@ -1,0 +1,58 @@
+{
+ "arm": "A",
+ "arm_frozen": true,
+ "arrivals": 134,
+ "cap_warning": false,
+ "dataset": "sealed",
+ "errors": [],
+ "finished_at_utc": "2026-11-28T17:36:00.179Z",
+ "how": "Each worker is one Stage 9 worker with its own databases; the driver's queue is the job queue. Investigation only (the agent's wait); quality comes from the sequential runs.",
+ "interrupted": false,
+ "kind": "live",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor.",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 6.9,
+   "p95_ms": 11.0
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 6.8,
+   "p95_ms": 9.5
+  }
+ },
+ "mode": "load",
+ "model_calls_billed": 447,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "profile": "group_100_properties",
+ "release_skew_ms": [
+  0.11
+ ],
+ "requests_sent": 134,
+ "run_id": "live-a-group-w1",
+ "runtime": "LIVE claude-haiku-5-5",
+ "schedule": {
+  "concurrency": null,
+  "duration_s": 1200.0,
+  "mode": "open",
+  "profile": "group_100_properties",
+  "rate_per_hour": 450.0,
+  "repetition": 1,
+  "requests": null,
+  "seed": 11201
+ },
+ "simulated": false,
+ "simulated_delay_median_s": null,
+ "spend_usd": 0.206242,
+ "split": "heldout",
+ "stage11_commit": "f29af4114b1e656b1277fb9b78255f94dc2c3772",
+ "stage11_tree_clean": true,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-28T17:15:05.947Z",
+ "time_scale": 1.0,
+ "worker_tracebacks": [],
+ "workers": 1,
+ "worlds_per_worker": 2
+}

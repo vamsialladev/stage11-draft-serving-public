@@ -1,0 +1,42 @@
+{
+ "arm": "B",
+ "arm_frozen": true,
+ "cap_warning": false,
+ "cases": 30,
+ "dataset": "sealed",
+ "finished_at_utc": "2026-11-30T01:34:13.330Z",
+ "interrupted": false,
+ "keeps_ai_text": false,
+ "kind": "live",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor.",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 13.0,
+   "p95_ms": 15.9
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 13.1,
+   "p95_ms": 18.5
+  }
+ },
+ "mode": "sequential",
+ "model_calls_billed": 102,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "planned_cases": 30,
+ "profile": "base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)",
+ "run_id": "live-b-stress-r3-rerun",
+ "run_number": 3,
+ "runtime": "ARM B (templates + exact cache) over LIVE claude-haiku-5-5",
+ "simulated": false,
+ "simulated_delay_median_s": null,
+ "spend_usd": 0.033577,
+ "split": "stress",
+ "stage11_commit": "b264f337ed3df81cb6b98966ca459d0a0e43dd7f",
+ "stage11_tree_clean": true,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-30T01:30:10.926Z",
+ "time_scale": 1.0
+}

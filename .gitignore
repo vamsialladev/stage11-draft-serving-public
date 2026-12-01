@@ -1,0 +1,33 @@
+# Secrets: never committed
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.gateway-keys/
+
+# Stage 9 is used from a pinned clone, never committed here
+vendor/
+
+# Python and tools
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Scratch output from generators and local servers
+eval/_sealed_work/
+*.gguf
+models/
+
+# Personal brand material lives outside every repo
+brand-content/
+
+# Regenerated data for Stage 9 public splits (mock and tuning runs)
+eval/_s9v1_work/
+
+# Downloaded tools (pinned, checksum-checked; docs/datasets-and-models.md)
+tools/

@@ -1,0 +1,42 @@
+{
+ "arm": "B",
+ "arm_frozen": false,
+ "cap_warning": false,
+ "cases": 30,
+ "dataset": "s9v1",
+ "finished_at_utc": "2026-11-27T02:06:19.020Z",
+ "interrupted": false,
+ "kind": "mock",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor.",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 28.6,
+   "p95_ms": 71.3
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 25.6,
+   "p95_ms": 109.1
+  }
+ },
+ "mode": "sequential",
+ "model_calls_billed": 0,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "planned_cases": 30,
+ "profile": "base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)",
+ "run_id": "mock-b-validation-m5",
+ "run_number": 1,
+ "runtime": "ARM B (templates + exact cache) over MOCK mock-rules-v1",
+ "simulated": false,
+ "simulated_delay_median_s": null,
+ "spend_usd": 0.0,
+ "split": "validation",
+ "stage11_commit": "1f55a54487e6f360f31b2ea057056b2075c2bc94",
+ "stage11_commit_before_email_rewrite": "72f6ddda473f4327e2071386bbf1621b5bb99acd",
+ "stage11_tree_clean": true,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-27T02:03:36.246Z",
+ "time_scale": 1.0
+}

@@ -1,0 +1,8 @@
+  10/30 cases
+  20/30 cases
+  30/30 cases
+wrote results\live\live-a-stress-r2
+# Run live-a-stress-r2
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. Arm A, LIVE claude-haiku-5-5, Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: sequential (base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)). Dataset sealed/stress.
+

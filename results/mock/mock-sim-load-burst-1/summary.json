@@ -1,0 +1,107 @@
+{
+ "answered": 12,
+ "breakdown_ms": {
+  "model": {
+   "max": 7184.5,
+   "n": 12,
+   "p50": 5007.3,
+   "p95": 7184.5,
+   "p99": 7184.5
+  },
+  "other": {
+   "max": 847.8,
+   "n": 12,
+   "p50": 182.0,
+   "p95": 847.8,
+   "p99": 847.8
+  },
+  "retrieval": {
+   "max": 1674.2,
+   "n": 12,
+   "p50": 1018.9,
+   "p95": 1674.2,
+   "p99": 1674.2
+  },
+  "validation": {
+   "max": 1.2,
+   "n": 12,
+   "p50": 0.1,
+   "p95": 1.2,
+   "p99": 1.2
+  },
+  "write": {
+   "max": 0.0,
+   "n": 12,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cross_member_suspects": 0,
+ "draft_rate": 1.0,
+ "drafts": 12,
+ "fallbacks": {},
+ "intake_ms": {
+  "max": 115.6,
+  "n": 12,
+  "p50": 15.8,
+  "p95": 115.6,
+  "p99": 115.6
+ },
+ "kind": "mock",
+ "mode": "load",
+ "model_only_ms_per_request": {
+  "max": 7184.5,
+  "n": 12,
+  "p50": 5007.3,
+  "p95": 7184.5,
+  "p99": 7184.5
+ },
+ "queue_ms": {
+  "max": 60468.8,
+  "n": 12,
+  "p50": 28089.0,
+  "p95": 60468.8,
+  "p99": 60468.8
+ },
+ "requests": 12,
+ "retried_requests": 0,
+ "run_id": "mock-sim-load-burst-1",
+ "share_with_draft_within_6s": 0.0,
+ "simulated": true,
+ "spend_usd": 0.0,
+ "stops": {
+  "sufficient_evidence": 12
+ },
+ "time_to_result_ms_all": {
+  "max": 67713.4,
+  "n": 12,
+  "p50": 35990.7,
+  "p95": 67713.4,
+  "p99": 67713.4
+ },
+ "tokens_in": 5088,
+ "tokens_out": 1440,
+ "turn_e2e_ms": {
+  "max": 3360.3,
+  "n": 36,
+  "p50": 1565.5,
+  "p95": 3025.8,
+  "p99": 3360.3
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 3.0,
+  "n": 12,
+  "p50": 3.0,
+  "p95": 3.0,
+  "p99": 3.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 67713.4,
+  "n": 12,
+  "p50": 35990.7,
+  "p95": 67713.4,
+  "p99": 67713.4
+ }
+}

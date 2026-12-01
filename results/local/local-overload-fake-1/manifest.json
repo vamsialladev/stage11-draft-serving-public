@@ -1,0 +1,93 @@
+{
+ "backend": "fake",
+ "capacity": {
+  "completions_per_s": 1.3278,
+  "latency_ms": {
+   "max": 1860.6,
+   "n": 20,
+   "p50": 1458.0,
+   "p95": 1575.7,
+   "p99": 1860.6
+  },
+  "ok": 20,
+  "requests": 20,
+  "seconds": 15.062
+ },
+ "criteria": {
+  "accepted_within_deadline_share_min": 0.95,
+  "allowed_statuses": [
+   200,
+   429,
+   503,
+   504
+  ],
+  "goodput_share_of_capacity_min": 0.9,
+  "refusal_p95_ms_max": 200
+ },
+ "deadline_ms": 10000,
+ "label": "SIMULATED backend (gateway/fake_backend.py): behaviour only. Simulated engagement, synthetic data.",
+ "max_in_flight": 2,
+ "max_queue": 4,
+ "multiple": 3.0,
+ "overload_rate_per_s": 3.9834,
+ "result": {
+  "accepted": 84,
+  "accepted_latency_ms": {
+   "max": 4812.2,
+   "n": 84,
+   "p50": 4185.6,
+   "p95": 4610.2,
+   "p99": 4812.2
+  },
+  "backend_stats": {
+   "cancelled": 0,
+   "completed": 104,
+   "failed": 0,
+   "peak_running": 2,
+   "received": 104,
+   "running": 0,
+   "traceparents": 104
+  },
+  "capacity_per_s": 1.3278,
+  "checks": {
+   "1_only_planned_statuses": true,
+   "2_retry_after_on_every_refusal": true,
+   "3_refusals_fast": true,
+   "4_backend_and_queue_bounded": true,
+   "5_accepted_keep_deadline": true,
+   "6_no_capacity_wasted": true
+  },
+  "gateway_stats": {
+   "circuit_open": false,
+   "in_flight": 0,
+   "max_in_flight": 2,
+   "max_queue": 4,
+   "outcomes": {
+    "ok": 104,
+    "queue_full": 162
+   },
+   "peak_waiting": 4,
+   "waiting": 0
+  },
+  "goodput_per_s": 1.3,
+  "goodput_share_of_capacity": 0.9791,
+  "passed": true,
+  "refusal_latency_ms": {
+   "max": 92.3,
+   "n": 162,
+   "p50": 10.4,
+   "p95": 34.3,
+   "p99": 72.9
+  },
+  "refused_429_503": 162,
+  "requests": 246,
+  "statuses": {
+   "200": 84,
+   "503": 162
+  }
+ },
+ "run_id": "local-overload-fake-1",
+ "seconds": 60.0,
+ "seed": 11404,
+ "started_at_utc": "2026-11-26T23:54:10.097576Z"
+}

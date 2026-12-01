@@ -1,0 +1,4 @@
+{"arrival_ms": 0.2, "dataset_case": "DV-038", "intake_ms": 35.8, "request": 0, "step": 1, "taken_ms": 0.2, "worker": 0}
+{"arrival_ms": 3248.4, "dataset_case": "DV-076", "intake_ms": 18.4, "request": 1, "step": 1, "taken_ms": 3248.4, "worker": 0}
+{"arrival_ms": 5689.2, "dataset_case": "DV-053", "intake_ms": 11.3, "request": 2, "step": 1, "taken_ms": 5689.2, "worker": 0}
+{"arrival_ms": 7296.2, "dataset_case": "DV-048", "intake_ms": 28.9, "request": 3, "step": 1, "taken_ms": 7296.2, "worker": 0}

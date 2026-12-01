@@ -1,0 +1,42 @@
+{
+ "arm": "A",
+ "arm_frozen": true,
+ "cap_warning": false,
+ "cases": 80,
+ "dataset": "sealed",
+ "finished_at_utc": "2026-11-27T12:33:40.337Z",
+ "interrupted": false,
+ "kind": "live",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor.",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 20.4,
+   "p95_ms": 33.0
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 27.3,
+   "p95_ms": 30.6
+  }
+ },
+ "mode": "sequential",
+ "model_calls_billed": 311,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "planned_cases": 80,
+ "profile": "base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)",
+ "run_id": "live-a-heldout-r3c",
+ "run_number": 3,
+ "runtime": "LIVE claude-haiku-5-5",
+ "simulated": false,
+ "simulated_delay_median_s": null,
+ "spend_usd": 0.146574,
+ "split": "heldout",
+ "stage11_commit": "cb973d849ccb2eb0302651d2239a6dae4d0de4fe",
+ "stage11_commit_before_email_rewrite": "4a62ab9f0aaf08cd42fe276793a4eebb4ab38d22",
+ "stage11_tree_clean": true,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-27T03:04:46.638Z",
+ "time_scale": 1.0
+}

@@ -1,0 +1,47 @@
+[project]
+name = "stage11-draft-serving"
+version = "0.1.0"
+description = "Stage 11 of a simulated hotel-group engagement: how to serve the support draft step (API, rules + cache, or self-hosted). Synthetic data."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Vamsi Alla" }]
+requires-python = ">=3.12,<3.13"
+# Runtime dependencies are Stage 9's, from its uv.lock at the pinned commit (vendor/stage9/.venv, D-001, D-003).
+dependencies = []
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["vendor", "eval/_sealed_work", "eval/_s9v1_work"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "BLE", "ISC", "PL", "RUF"]
+ignore = [
+    "PLR0913",  # driver and journey functions take many explicit arguments on purpose
+    "PLR0915",
+    "PLR0912",
+    "PLR0917",  # same as PLR0913: explicit arguments on purpose
+    "ISC004",   # implicit concatenation inside lists is how the reports build long lines
+    "PLR2004",
+    "S101",     # asserts in tests
+    "S311",     # seeded random for schedules and samples, not security
+    "S603",
+    "S607",     # git called by name, with fixed arguments
+    "E731",
+    "PLC0415",  # imports inside functions keep Stage 9 off the import path until it's set up
+    "RUF001",
+    "RUF002",
+    "RUF003",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PLR2004", "S101"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["s11", "bench", "arms"]
+known-third-party = ["app", "evaluations", "benchmarks", "seed_data", "mock_customer_api"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["slow: runs Stage 9's path end to end (tens of seconds)"]

@@ -1,0 +1,18 @@
+2026-11-29T15:27:48+00:00 uptime 22 s; boot 1; phase vllm; 2026-11-29T15:26:52Z
+2026-11-29T15:28:15+00:00 uptime 52 s; boot 1; phase vllm; 2026-11-29T15:26:52Z
+2026-11-29T15:28:38+00:00 uptime 86 s; boot 1; phase vllm; 2026-11-29T15:26:52Z
+2026-11-29T15:29:01+00:00 uptime 118 s; boot 1; phase vllm; 2026-11-29T15:26:52Z
+2026-11-29T15:29:25+00:00 uptime 148 s; boot 1; phase exited 1; 2026-11-29T15:29:11Z
+  log: (EngineCore pid=413) ERROR 11-29 15:29:09 [core.py:1757]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/core/kv_cache_planning.py", line 1849, in shrink_kv_cache_configs
+  log: (EngineCore pid=413) ERROR 11-29 15:29:09 [core.py:1757]     _check_enough_kv_cache_memory(
+  log: (EngineCore pid=413) ERROR 11-29 15:29:09 [core.py:1757]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/core/kv_cache_planning.py", line 124, in _check_enough_kv_cache_memory
+  log: (EngineCore pid=413) ERROR 11-29 15:29:09 [core.py:1757]     raise ValueError(
+  log: (EngineCore pid=413) ERROR 11-29 15:29:09 [core.py:1757] ValueError: To serve at least one request with the model's max seq len (32768), (4.5 GiB KV cache is needed, which is larger than the available KV cache memory (3.58 GiB). Based on the available memory, the estimated maximum model length is 26
+  log: Traceback (most recent call last):
+  log: raise ValueError(
+  log: ValueError: To serve at least one request with the model's max seq len (32768), (4.5 GiB KV cache is needed, which is larger than the available KV cache memory (3.58 GiB). Based on the available memory, the estimated maximum model length is 26048. The extensible KV cache already takes all device mem
+  log: Traceback (most recent call last):
+  log: raise RuntimeError(
+  log: RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+  log: VLLM_EXIT 1 2026-11-29T15:29:11Z
+exit 10

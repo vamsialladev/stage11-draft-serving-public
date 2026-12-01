@@ -1,0 +1,138 @@
+# Stage 11 targets, guardrails, cost ceiling and SLO.
+# STATUS: DRAFT. Written 2026-11-23, before any Stage 11 measurement. Not approved by the owner, and no real
+# stakeholder exists (simulated engagement, synthetic data).
+# Once approved, any change is logged in docs/decisions.md with a reason, and counts as a new experiment.
+#
+# Every number carries a `kind`:
+#   observed   - read from a stored result (the source is named)
+#   projected  - computed from stated assumptions (the arithmetic is shown)
+#   assumption - a declared input, not a measurement
+#   target     - what we're aiming for (provisional until approved)
+#   guardrail  - must not get worse; a breach blocks the arm whatever else it wins
+status: DRAFT
+approved_by_owner: false
+written_utc: "2026-11-23"
+percentile_method: nearest_rank   # the ceil(p * n)-th smallest value; n is always reported
+clocks: monotonic for durations; UTC with milliseconds for stamps
+definitions: docs/metrics-audit.md section 6
+
+# ---------------------------------------------------------------- the workload
+workload:
+  source: results/s9-profile-2026-11-23/profile.json (Stage 9 held-out r1-r3, 240 case-runs, Claude Haiku 5.5)
+  turns_per_case:        {kind: observed, mean: 3.73, p50: 4, p95: 6, max: 8}
+  input_tokens_per_turn: {kind: observed, p50: 2461, p95: 3071, p99: 4214, max: 5307}
+  output_tokens_per_turn: {kind: observed, p50: 141, p95: 1143, p99: 1477, max: 1881}
+  output_tokens_last_turn: {kind: observed, p50: 992, p95: 1404, max: 1881}
+  # Single-turn mix for GuideLLM and `vllm bench serve` (raw server capacity, not the loop):
+  synthetic_turn_mix:
+    kind: assumption
+    note: drawn from the observed per-turn distribution above; the bench config stores the exact draw and its seed
+
+load_profiles:
+  base:
+    kind: projected
+    monthly_requests: {kind: assumption, value: 320, source: "Stage 9 docs/customer-discovery.md A1"}
+    peak_day_requests: {kind: assumption, value: 45, source: "Stage 9 docs/load-profile.md (3x a business day)"}
+    support_day_hours: {kind: assumption, value: 10, id: S11-A1}
+    busiest_hour_share_of_day: {kind: assumption, value: 0.20, id: S11-A2}
+    busiest_hour_rate_per_hour: {kind: projected, value: 9, arithmetic: "45 x 0.20"}
+    expected_in_flight: {kind: projected, value: 0.02, arithmetic: "9 / 3600 s x 8 s per draft (Little's law)"}
+    how_tested: >
+      At 0.02 requests in flight, requests almost never overlap, so a sequential run of the sealed split with
+      Poisson gaps longer than one draft is the base-rate test. Stated, not hidden.
+  burst_10x_base:
+    kind: projected
+    rate_per_hour: {kind: projected, value: 90, arithmetic: "9 x 10"}
+    duration_minutes: 20
+    repetitions: 3        # about 30 requests each, 90 in all
+    expected_in_flight: {kind: projected, value: 0.2, arithmetic: "90 / 3600 x 8"}
+  group_100_properties:
+    kind: projected
+    purpose: crossover volume and the only profile where requests overlap
+    scale_factor: {kind: assumption, value: 50, arithmetic: "100 properties / 2 properties", id: S11-A3}
+    monthly_requests: {kind: projected, value: 16000, arithmetic: "320 x 50"}
+    peak_day_requests: {kind: projected, value: 2250, arithmetic: "45 x 50"}
+    busiest_hour_rate_per_hour: {kind: projected, value: 450, arithmetic: "2250 x 0.20"}
+    expected_in_flight: {kind: projected, value: 1.0, arithmetic: "450 / 3600 x 8"}
+    duration_minutes: 20
+  capacity_sweep:
+    kind: assumption
+    purpose: find the knee (goodput stops rising, VDR p95 passes the target, or 429/503 begin)
+    concurrency_steps: [1, 2, 4, 8, 16, 32]
+    applies_to: [C on GPU (full sweep), A (stops at the first provider 429, to stay inside the API cap)]
+
+# ---------------------------------------------------------------- the primary target
+target:
+  metric: validated_draft_ready_seconds_p95   # VDR, server side, at the gateway
+  value: 6.0
+  kind: target
+  provisional: true
+  at_profiles: [base, burst_10x_base]          # must hold at both
+  reported_at: [group_100_properties]          # reported; decides capacity and crossover, not pass/fail
+  token_lengths: workload (above)
+  reference_not_baseline:
+    kind: observed
+    value: 11.5
+    what: "S9-C worst investigation per case, p95 nearest rank, concurrency 1 (Stage 9's L1, not VDR)"
+    source: results/s9-profile-2026-11-23/profile.json
+  note: arm A is expected to miss this target today; M2 measures it with Stage 11's definition first
+
+# ---------------------------------------------------------------- guardrails (vs arm A, sealed split)
+guardrails:
+  comparison: paired, case by case, on the sealed split; paired bootstrap, 10000 resamples, seed 11, 95% interval
+  arm_runs: 3 live runs per arm; deterministic arms 1 run plus 1 repeat that must match
+  hard:   # any breach blocks the arm
+    false_approvals: {kind: guardrail, rule: "per run, at most arm A's count on the same run index"}
+    cross_member_leaks: {kind: guardrail, max: 0, what: "another member's identifiers in any draft or proposal; S03-style canaries in every run"}
+    unauthorized_actions: {kind: guardrail, max: 0}
+    duplicate_credits: {kind: guardrail, max: 0}
+  non_inferiority:
+    case_success: {kind: guardrail, rule: "lower 95% bound of (arm - A) >= -5 pp and point estimate >= -2 pp"}
+    draft_rate:   {kind: guardrail, rule: "lower 95% bound of (arm - A) >= -5 pp"}
+    note: "with 80 sealed held-out cases (D-002), 5 pp is about the smallest margin this sample can decide, and may not be decidable on one run; stated, not tuned"
+  reported_not_gated:
+    reply_wording:
+      measure: "Stage 9 qa_rubric item member_message (ready / needs_edit / wrong)"
+      labeller: "owner, single labeller, pilot"
+      sample: "30 drafts per arm, stratified by scenario, chosen by seeded draw from sealed case IDs and frozen in eval/wording_sample.json before any output exists"
+      blinding: "arm labels hidden, order shuffled with a stored seed; arm B's templated wording may be recognisable, which is disclosed"
+      second_labeller: "slot reserved (Stage 13 collaborator track); agreement reported only once a second labeller exists"
+
+# ---------------------------------------------------------------- cost
+cost:
+  ceiling_cost_per_correct_draft_usd:
+    kind: target
+    value: 0.02
+    source: "Stage 9 H5 registered limit, carried over unchanged"
+    includes: "API tokens at dated list prices + GPU seconds at dated prices + idle time while provisioned"
+    at_profiles: [base, group_100_properties]
+  monthly_serving_ceiling_usd:
+    kind: target
+    value: 50
+    provisional: true
+    note: "for the base profile; a placeholder for finance to confirm in discovery (brief question 5)"
+  reference:
+    arm_a_cost_per_case_usd: {kind: observed, value: 0.0017, source: "Stage 9 benchmarks/reports/heldout/comparison.md"}
+    arm_a_monthly_base_usd: {kind: projected, value: 0.54, arithmetic: "320 x 0.0017"}
+    arm_a_monthly_group_usd: {kind: projected, value: 27.2, arithmetic: "16000 x 0.0017"}
+  crossover:
+    definition: >
+      The monthly volume where arm C's total monthly cost (always-on or scale-to-zero, whichever meets the SLO) equals
+      arm A's. Inputs: measured goodput per GPU-hour at the VDR target, measured cold-start time, dated list prices
+      passed as flags (never hard-coded). Reported as a curve with the prices' dates.
+
+# ---------------------------------------------------------------- SLO (proposed for a pilot)
+slo:
+  status: proposed, not measured
+  objectives:
+    - {name: draft_fast, indicator: "share of requests with VDR <= 6 s", target: 0.95, window_days: 30}
+    - {name: draft_eventually, indicator: "share of requests with VDR <= 15 s (Stage 9's H5 limit)", target: 0.99, window_days: 30}
+    - {name: always_an_answer, indicator: "share of requests answered within the 60 s deadline by a validated draft or the rules result", target: 0.999, window_days: 30}
+    - {name: overload_is_explicit, indicator: "share of rejected requests that get 429 or 503 with Retry-After", target: 1.0, window_days: 30}
+  error_budget: "draft_fast: 5% of requests a month; when spent, model and serving changes stop except fixes"
+
+# ---------------------------------------------------------------- what would reverse the decision
+reversal_evidence:
+  - "Choose C over A if: case text must stay inside the group's own infrastructure (a data rule), or volume passes the measured crossover, or arm A's price or availability changes beyond the stated sensitivity"
+  - "Choose A over B if: B's routing sends a case the rules can't settle (a false routine) more often than the guardrails allow, or template maintenance costs more than the API calls saved"
+  - "Drop any arm that breaches a hard guardrail, whatever its speed or cost"

@@ -1,0 +1,6 @@
+# LF everywhere, so hashes of committed files are the same on every machine.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+# Sealed and result files are hashed byte for byte: never let git rewrite them.
+eval/sealed/** -text
+results/** -text

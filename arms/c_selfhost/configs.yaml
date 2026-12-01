@@ -1,0 +1,15 @@
+# Arm C configs (M6). What the client sends per config; the server flags are recorded beside them so a run's freeze
+# covers both. Config 2 is tuned on dev / validation only, never on the sealed split (M1.5 rules).
+configs:
+  "1":
+    name: defaults
+    extra_body: {}
+    server_flags: >-
+      --enable-auto-tool-choice --tool-call-parser hermes --max-model-len 16384
+  "2":
+    name: tuned (thinking off; set after config 1's dev run, before any sealed run)
+    extra_body:
+      chat_template_kwargs:
+        enable_thinking: false
+    server_flags: >-
+      --enable-auto-tool-choice --tool-call-parser hermes --max-model-len 16384 --enable-prefix-caching

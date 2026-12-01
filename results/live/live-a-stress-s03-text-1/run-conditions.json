@@ -1,0 +1,60 @@
+{
+ "command_exit": 0,
+ "started_utc": "2026-11-29T12:32:33.427859+00:00",
+ "ended_utc": "2026-11-29T12:33:29.593725+00:00",
+ "waited_for_quiet_s": 60,
+ "finished": true,
+ "cpu_samples": 11,
+ "cpu_pct_p50": 54.8,
+ "cpu_pct_max": 88.4,
+ "busy_share": 0.091,
+ "power_events": [],
+ "flagged": false,
+ "flag_reasons": [],
+ "cpu_series": [
+  {
+   "utc": "12:32:38",
+   "cpu_pct": 30.8
+  },
+  {
+   "utc": "12:32:43",
+   "cpu_pct": 61.1
+  },
+  {
+   "utc": "12:32:48",
+   "cpu_pct": 88.4
+  },
+  {
+   "utc": "12:32:53",
+   "cpu_pct": 66.4
+  },
+  {
+   "utc": "12:32:58",
+   "cpu_pct": 58.2
+  },
+  {
+   "utc": "12:33:03",
+   "cpu_pct": 51.4
+  },
+  {
+   "utc": "12:33:08",
+   "cpu_pct": 53.1
+  },
+  {
+   "utc": "12:33:13",
+   "cpu_pct": 52.9
+  },
+  {
+   "utc": "12:33:18",
+   "cpu_pct": 54.8
+  },
+  {
+   "utc": "12:33:23",
+   "cpu_pct": 62.9
+  },
+  {
+   "utc": "12:33:28",
+   "cpu_pct": 51.0
+  }
+ ]
+}

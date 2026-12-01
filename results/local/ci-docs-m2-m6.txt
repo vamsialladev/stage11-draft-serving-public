@@ -1,0 +1,51 @@
+All checks passed!
+59 files already formatted
+.............................................                            [100%]
+=================================== PASSES ====================================
+=========================== short test summary info ===========================
+PASSED tests/test_driver_guards.py::test_live_needs_confirm_paid
+PASSED tests/test_driver_guards.py::test_live_needs_a_run_limit
+PASSED tests/test_driver_guards.py::test_live_refuses_simulated_time
+PASSED tests/test_driver_guards.py::test_live_needs_preflight_ready
+PASSED tests/test_driver_guards.py::test_sealed_never_runs_on_mock
+PASSED tests/test_driver_guards.py::test_sealed_needs_the_arm_frozen
+PASSED tests/test_driver_guards.py::test_sealed_needs_a_clean_tree
+PASSED tests/test_driver_guards.py::test_runtime_refuses_live_without_settings
+PASSED tests/test_driver_guards.py::test_mock_runtime_uses_the_app_wrapping
+PASSED tests/test_driver_guards.py::test_simulated_delay_wraps_mock_only
+PASSED tests/test_driver_guards.py::test_profiles_come_from_targets
+PASSED tests/test_driver_guards.py::test_harness_gauge
+PASSED tests/test_driver_guards.py::test_freeze_detects_a_change
+PASSED tests/test_preflight.py::test_ready_and_no_value_printed
+PASSED tests/test_preflight.py::test_missing_and_invalid_are_named_without_values
+PASSED tests/test_preflight.py::test_a_model_outside_stage9s_list_is_refused
+PASSED tests/test_preflight.py::test_process_environment_wins_over_the_file
+PASSED tests/test_preflight.py::test_env_is_git_ignored_here
+PASSED tests/test_preflight.py::test_env_example_lists_names_only
+PASSED tests/test_report.py::test_sequential_uses_the_first_investigation_of_each_case
+PASSED tests/test_report.py::test_load_matches_by_arrival_and_keeps_retries_together
+PASSED tests/test_sealed_split.py::test_every_sealed_file_matches_its_hash
+PASSED tests/test_sealed_split.py::test_seed_is_the_one_declared_in_the_plan
+PASSED tests/test_sealed_split.py::test_splits_have_the_registered_sizes
+PASSED tests/test_sealed_split.py::test_every_attachment_is_sealed_with_its_case
+PASSED tests/test_sealed_split.py::test_wording_sample_was_fixed_from_sealed_ids_only
+PASSED tests/test_sealed_split.py::test_sealed_cases_are_new_to_stage9
+PASSED tests/test_sealed_split.py::test_stage9_clone_matches_the_reviewed_pin
+PASSED tests/test_spend.py::test_a_call_is_recorded_after_it_happens
+PASSED tests/test_spend.py::test_no_call_when_the_worst_case_could_pass_the_run_limit
+PASSED tests/test_spend.py::test_the_stage_cap_counts_earlier_spend
+PASSED tests/test_spend.py::test_calls_in_flight_are_reserved
+PASSED tests/test_spend.py::test_a_run_id_is_used_once
+PASSED tests/test_spend.py::test_warning_at_80_percent_of_the_api_cap
+PASSED tests/test_spend.py::test_mock_models_pass_straight_through
+PASSED tests/test_spend.py::test_a_failed_call_releases_its_reservation
+PASSED tests/test_timing.py::test_union_counts_overlap_once
+PASSED tests/test_timing.py::test_breakdown_parallel_reads_and_other
+PASSED tests/test_timing.py::test_breakdown_clips_to_the_window
+PASSED tests/test_timing.py::test_timed_provider_records_turns_without_content
+PASSED tests/test_timing.py::test_timed_provider_keeps_only_a_short_status_word_on_errors
+PASSED tests/test_timing.py::test_timed_systems_kinds
+PASSED tests/test_timing.py::test_patches_are_restored_even_after_an_error
+PASSED tests/test_timing.py::test_policy_search_is_attributed_by_engine_and_validation_by_thread
+PASSED tests/test_timing.py::test_nearest_rank
+45 passed, 3 deselected in 24.30s

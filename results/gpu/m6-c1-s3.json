@@ -1,0 +1,27 @@
+{
+  "session": "m6-c1-s3",
+  "config": "1",
+  "image": "vllm/vllm-openai@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "gpu": "NVIDIA L4",
+  "cloud_type_requested": "SECURE",
+  "price_per_h_listed": 0.69,
+  "max_hours": 6.0,
+  "worst_case_usd": 4.14,
+  "create_started_utc": "2026-11-29T15:35:53+00:00",
+  "pod": {
+    "id": "e3fq3aaeu9bc37",
+    "name": "s11-vllm-m6-c1-s3",
+    "desiredStatus": "RUNNING",
+    "costPerHr": 0.69,
+    "gpuCount": 1,
+    "imageName": "vllm/vllm-openai@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1"
+  },
+  "ended_utc": "2026-11-29T16:31:59+00:00",
+  "mode": "serve",
+  "deadline_utc": "2026-11-29T21:35:53+00:00",
+  "base_url": "https://e3fq3aaeu9bc37-8000.proxy.runpod.net",
+  "ready_utc": "2026-11-29T15:38:24+00:00",
+  "estimated_cost_usd": 0.6452
+}

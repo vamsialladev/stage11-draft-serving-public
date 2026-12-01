@@ -1,0 +1,45 @@
+{
+ "arm": "A",
+ "arm_frozen": false,
+ "cap_warning": false,
+ "dataset": "s9v1",
+ "finished_at_utc": "2026-11-26T21:12:21.104Z",
+ "interrupted": true,
+ "kind": "mock",
+ "label": "SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. SIMULATED delay or compressed time: not a latency result.",
+ "mode": "sweep",
+ "model_calls_billed": 0,
+ "path": "Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on",
+ "percentile_method": "nearest_rank",
+ "profile": "capacity_sweep",
+ "run_id": "mock-sim-sweep-1",
+ "runtime": "MOCK mock-rules-v1+simulated-delay (SIMULATED delay)",
+ "simulated": true,
+ "simulated_delay_median_s": 0.5,
+ "spend_usd": 0.0,
+ "split": "dev",
+ "stage11_commit": "1f1cd2067fdb3a1a69609542fe3aa931a7415955",
+ "stage11_commit_before_email_rewrite": "b712ea02dfbc4ec15c311c5746dfe7029a157847",
+ "stage11_tree_clean": false,
+ "stage9_commit": "97f6b1fc3a973bbe3add90bc29b6a6df9206c4cc",
+ "started_at_utc": "2026-11-26T21:12:03.224Z",
+ "steps": [
+  {
+   "concurrency": 1,
+   "errors": [],
+   "planned": 4,
+   "sent": 4
+  },
+  {
+   "concurrency": 2,
+   "errors": [
+    "worker-0: KeyError: 'config'",
+    "worker-1: OperationalError: (sqlite3.OperationalError) not an error\n[SQL: \nCREATE TABLE cases (\n\tid INTEGER NOT NULL, \n\treference VARCHAR(32) NOT NULL, \n\tarm VARCHAR(8) NOT NULL, \n\tcustomer_id VARCHAR(32) NOT NULL, \n\tqueue VARCHAR(16) NOT NULL, \n\tstatus VARCHAR(32) NOT NULL, \n\tcreated_by VARCHAR(64) NOT NULL, \n\tassigned_to VARCHAR(64), \n\treceived_at_utc VARCHAR(20) NOT NULL, \n\tsource_ref VARCHAR(64), \n\tresolution_code VARCHAR(48), \n\tresolution_note TEXT, \n\tversion INTEGER NOT NULL, \n\tcreated_at_utc VARCHAR(20) NOT NULL, \n\tupdated_at_utc VARCHAR(20) NOT NULL, \n\tPRIMARY KEY (id), \n\tUNIQUE (reference)\n)\n\n]\n(Background on this error at: https://sqlalche.me/e/21/e3q8)"
+   ],
+   "planned": 4,
+   "sent": 0
+  }
+ ],
+ "stopped_because": "worker error at concurrency 2",
+ "time_scale": 1.0
+}

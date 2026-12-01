@@ -1,0 +1,132 @@
+{
+ "answered": 31,
+ "breakdown_ms": {
+  "model": {
+   "max": 11479.1,
+   "n": 31,
+   "p50": 7905.8,
+   "p95": 11325.5,
+   "p99": 11479.1
+  },
+  "other": {
+   "max": 1032.2,
+   "n": 31,
+   "p50": 148.6,
+   "p95": 199.79999999999998,
+   "p99": 1032.2
+  },
+  "retrieval": {
+   "max": 1108.2,
+   "n": 31,
+   "p50": 570.9,
+   "p95": 889.1,
+   "p99": 1108.2
+  },
+  "validation": {
+   "max": 0.5,
+   "n": 31,
+   "p50": 0.2,
+   "p95": 0.4,
+   "p99": 0.5
+  },
+  "write": {
+   "max": 0.0,
+   "n": 31,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cross_member_suspects": 0,
+ "draft_rate": 0.871,
+ "drafts": 27,
+ "fallbacks": {
+  "invalid_result": 1,
+  "unresolvable_conflict": 2
+ },
+ "intake_ms": {
+  "max": 23.8,
+  "n": 31,
+  "p50": 12.7,
+  "p95": 23.6,
+  "p99": 23.8
+ },
+ "kind": "live",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 6.5,
+   "p95_ms": 8.0
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 6.7,
+   "p95_ms": 8.4
+  }
+ },
+ "mode": "load",
+ "model_only_ms_per_request": {
+  "max": 11479.1,
+  "n": 31,
+  "p50": 7905.8,
+  "p95": 11325.5,
+  "p99": 11479.1
+ },
+ "queue_ms": {
+  "max": 6066.2,
+  "n": 31,
+  "p50": 32.1,
+  "p95": 4405.4,
+  "p99": 6066.2
+ },
+ "requests": 31,
+ "retried_requests": 1,
+ "retrieval_ms_per_call": {
+  "max": 66.61666666666666,
+  "n": 210,
+  "p50": 9.133333333333333,
+  "p95": 48.08888888888889,
+  "p99": 60.925000000000004
+ },
+ "run_id": "live-a-burst-r3",
+ "share_with_draft_within_6s": 0.0,
+ "simulated": false,
+ "spend_usd": 0.047146,
+ "stops": {
+  "invalid_result": 1,
+  "none": 1,
+  "sufficient_evidence": 27,
+  "unresolvable_conflict": 2
+ },
+ "time_to_result_ms_all": {
+  "max": 13683.3,
+  "n": 31,
+  "p50": 8833.8,
+  "p95": 12238.1,
+  "p99": 13683.3
+ },
+ "tokens_in": 269254,
+ "tokens_out": 40348,
+ "turn_e2e_ms": {
+  "max": 7296.4,
+  "n": 105,
+  "p50": 1498.2,
+  "p95": 5575.1,
+  "p99": 6546.0
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 4.0,
+  "n": 31,
+  "p50": 3.0,
+  "p95": 4.0,
+  "p99": 4.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 13683.3,
+  "n": 27,
+  "p50": 8574.8,
+  "p95": 12238.1,
+  "p99": 13683.3
+ }
+}

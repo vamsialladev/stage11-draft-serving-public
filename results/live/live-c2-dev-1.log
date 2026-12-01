@@ -1,0 +1,8 @@
+job lease lost id=13 kind=investigate_case
+  10/20 cases
+  20/20 cases
+wrote results\live\live-c2-dev-1
+# Run live-c2-dev-1
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. Arm C, LIVE ARM C config 2: Qwen/Qwen3-8B (self-hosted, OpenAI-compatible), Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: sequential (base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)). Dataset s9v1/dev.
+

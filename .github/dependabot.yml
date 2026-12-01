@@ -1,0 +1,8 @@
+# Stage 11's Python dependencies are Stage 9's lock at the pinned commit (D-001); they move when the pin moves.
+# Dependabot watches the GitHub Actions used by CI.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

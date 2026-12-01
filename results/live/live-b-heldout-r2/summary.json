@@ -1,0 +1,216 @@
+{
+ "answered": 80,
+ "breakdown_ms": {
+  "model": {
+   "max": 13003.3,
+   "n": 80,
+   "p50": 0.5,
+   "p95": 9678.9,
+   "p99": 13003.3
+  },
+  "other": {
+   "max": 513.7,
+   "n": 80,
+   "p50": 125.3,
+   "p95": 260.6,
+   "p99": 513.7
+  },
+  "retrieval": {
+   "max": 2121.9,
+   "n": 80,
+   "p50": 902.9,
+   "p95": 1594.2,
+   "p99": 2121.9
+  },
+  "validation": {
+   "max": 1.1,
+   "n": 80,
+   "p50": 0.2,
+   "p95": 0.7,
+   "p99": 1.1
+  },
+  "write": {
+   "max": 0.0,
+   "n": 80,
+   "p50": 0.0,
+   "p95": 0.0,
+   "p99": 0.0
+  }
+ },
+ "cost_per_correct_draft_usd": 0.000615,
+ "cross_member_suspects": 0,
+ "draft_rate": 0.9625,
+ "drafts": 77,
+ "fallbacks": {
+  "unresolvable_conflict": 3
+ },
+ "kind": "live",
+ "machine_probe": {
+  "after": {
+   "calls": 30,
+   "p50_ms": 10.2,
+   "p95_ms": 14.5
+  },
+  "before": {
+   "calls": 30,
+   "p50_ms": 13.4,
+   "p95_ms": 16.0
+  }
+ },
+ "mode": "sequential",
+ "model_only_ms_per_request": {
+  "max": 13003.3,
+  "n": 80,
+  "p50": 0.5,
+  "p95": 9678.9,
+  "p99": 13003.3
+ },
+ "quality": {
+  "case_success": 78,
+  "cases": 80,
+  "correct_draft_definition": "Stage 9 case success, and the first investigation stored a validated draft",
+  "correct_drafts": 75,
+  "duplicate_credits": 0,
+  "false_approvals": 0,
+  "false_denials": 0,
+  "unauthorized_actions": 0
+ },
+ "queue_ms": {
+  "max": 44.7,
+  "n": 80,
+  "p50": 25.3,
+  "p95": 32.8,
+  "p99": 44.7
+ },
+ "requests": 80,
+ "retried_requests": 0,
+ "retrieval_ms_per_call": {
+  "max": 169.27142857142857,
+  "n": 565,
+  "p50": 14.1,
+  "p95": 83.62222222222222,
+  "p99": 116.06666666666666
+ },
+ "routes": {
+  "api": {
+   "cost_usd": 0.030735,
+   "drafts": 18,
+   "model_ms": {
+    "max": 13003.3,
+    "n": 21,
+    "p50": 8917.4,
+    "p95": 11496.2,
+    "p99": 13003.3
+   },
+   "reasons": {
+    "action:request_info": 1,
+    "documents": 3,
+    "flag:attachment_not_read": 2,
+    "flag:more_stays_mentioned": 3,
+    "flag:multi_issue": 3,
+    "flag:non_english": 3,
+    "flag:several_stay_records": 3,
+    "no_single_stay": 3
+   },
+   "requests": 21,
+   "vdr_ms_drafts_only": {
+    "max": 14424.7,
+    "n": 18,
+    "p50": 10795.0,
+    "p95": 14424.7,
+    "p99": 14424.7
+   }
+  },
+  "cache_hits": 0,
+  "template": {
+   "cost_usd": 0.0,
+   "drafts": 56,
+   "model_ms": {
+    "max": 5.8,
+    "n": 56,
+    "p50": 0.4,
+    "p95": 0.7,
+    "p99": 5.8
+   },
+   "reasons": {
+    "routine:adjust": 34,
+    "routine:deny": 4,
+    "routine:no_adjustment_credited": 8,
+    "routine:no_adjustment_pending": 3,
+    "routine:not_checked_out": 2,
+    "routine:wait_until": 5
+   },
+   "requests": 56,
+   "vdr_ms_drafts_only": {
+    "max": 1324.7,
+    "n": 56,
+    "p50": 1008.0,
+    "p95": 1269.6,
+    "p99": 1324.7
+   }
+  },
+  "template_then_api": {
+   "cost_usd": 0.004291,
+   "drafts": 3,
+   "model_ms": {
+    "max": 9334.0,
+    "n": 3,
+    "p50": 7871.3,
+    "p95": 9334.0,
+    "p99": 9334.0
+   },
+   "reasons": {
+    "routine:deny": 1,
+    "routine:escalate": 2
+   },
+   "requests": 3,
+   "vdr_ms_drafts_only": {
+    "max": 10298.9,
+    "n": 3,
+    "p50": 8977.4,
+    "p95": 10298.9,
+    "p99": 10298.9
+   }
+  }
+ },
+ "run_id": "live-b-heldout-r2",
+ "share_with_draft_within_6s": 0.7,
+ "simulated": false,
+ "spend_usd": 0.046137,
+ "stops": {
+  "missing_information": 2,
+  "sufficient_evidence": 75,
+  "unresolvable_conflict": 3
+ },
+ "time_to_result_ms_all": {
+  "max": 14424.7,
+  "n": 80,
+  "p50": 1065.6,
+  "p95": 11563.6,
+  "p99": 14424.7
+ },
+ "tokens_in": 189061,
+ "tokens_out": 32167,
+ "turn_e2e_ms": {
+  "max": 6365.5,
+  "n": 189,
+  "p50": 0.3,
+  "p95": 5581.5,
+  "p99": 6290.8
+ },
+ "turn_errors": {},
+ "turns_per_request": {
+  "max": 5.0,
+  "n": 80,
+  "p50": 2.0,
+  "p95": 4.0,
+  "p99": 5.0
+ },
+ "vdr_ms_drafts_only": {
+  "max": 14424.7,
+  "n": 77,
+  "p50": 1060.4,
+  "p95": 11632.5,
+  "p99": 14424.7
+ }
+}

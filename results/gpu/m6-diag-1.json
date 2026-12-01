@@ -1,0 +1,42 @@
+{
+  "session": "m6-diag-1",
+  "config": "1",
+  "image": "vllm/vllm-openai@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1",
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "gpu": "NVIDIA L4",
+  "cloud_type_requested": "SECURE",
+  "price_per_h_listed": 0.69,
+  "max_hours": 0.3,
+  "worst_case_usd": 0.207,
+  "create_started_utc": "2026-11-29T15:26:44+00:00",
+  "pod": {
+    "id": "anuxzdcovas6gu",
+    "name": "s11-vllm-m6-diag-1",
+    "desiredStatus": "RUNNING",
+    "costPerHr": 0.69,
+    "gpuCount": 1,
+    "imageName": "vllm/vllm-openai@sha256:20fdb089454afbb324efa4110a2c025ff7b27cc1a086e07aa580b18df8ad1ce1"
+  },
+  "ended_utc": "2026-11-29T15:29:38+00:00",
+  "mode": "diag",
+  "deadline_utc": "2026-11-29T15:44:44+00:00",
+  "base_url": "https://anuxzdcovas6gu-8000.proxy.runpod.net",
+  "diag": {
+    "phase": "exited",
+    "uptimes_s": [
+      22,
+      52,
+      86,
+      118,
+      148
+    ],
+    "files": [
+      "info.txt",
+      "status",
+      "vllm.log"
+    ],
+    "saved_to": "results/gpu/m6-diag-1"
+  },
+  "estimated_cost_usd": 0.0334
+}

@@ -1,0 +1,14 @@
+# Never in the image: secrets, git history, local environments and generated work folders.
+.env
+.env.*
+!.env.example
+.git
+vendor/
+.venv/
+**/__pycache__/
+.ruff_cache/
+.pytest_cache/
+eval/_s9v1_work/
+eval/_sealed_work/
+.worktrees/
+public/

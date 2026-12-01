@@ -1,0 +1,29 @@
+{
+ "arm": "c_selfhost",
+ "hash": "SHA-256, CRLF as LF",
+ "files_sha256_lf": {
+  "arms/__init__.py": "bf141afb4d0ab6d7ed72b50d7bd00f25b257d398f7847c24848b1b59a7aae9a8",
+  "arms/c_selfhost/__init__.py": "a5192e0072f57a8adecec4cb36a38cd48f17e6ba5f526aba56d0f1ef018428b6",
+  "arms/c_selfhost/configs.yaml": "ab9bd579ed479cb0e5bdd8fcf1ae6196965e24681173ac770de9c5e648b13ccc",
+  "arms/c_selfhost/openai_compat.py": "46c4f839a0d648dc25702bde26b223293297cc7db72e47945b52ae3ca3c2fa09",
+  "bench/__init__.py": "7b738cb77b8dc19fbd29712f799a1e699749d5a0892aaed4d82065301fab54c3",
+  "bench/driver.py": "25bc652e2a89dd40eca2e96ec767eed04c6cc8f2a9db28b04fdfd0bf5216bb25",
+  "bench/overload.py": "aa531a735f7a24a80dcc290a09d68f406561556d3bd3bb8ee951d748d78c2b25",
+  "bench/profiles.py": "c56dde815dc8a11871fd5304d4c0929b975ad25d183f47179282c839633b2f56",
+  "bench/report.py": "d2edeab6ee0943caf4483cd4a0e3ff68477ed141906047403208003d55242070",
+  "eval/sealed/manifest.json": "8aafb230001ae1416c6d4193fb49fe040c5fd2b83131ed274b632dc8889c0094",
+  "eval/stage9-pin.json": "ee8503a4bd64281aa2d2d8e57bf540ac9d99cc145b4c63a37ae23c6ce14a39ee",
+  "s11/__init__.py": "f3aaa06155d65a1a8996a415c0a8e63c290dbf70be4f006426e70ae2ff5459d0",
+  "s11/datasets.py": "d51f8393522d6758ddca6b39ba628d5422491ec481ca902216dec53f5621fe4b",
+  "s11/freeze.py": "ab823cd9b2c12a38b0ae8e1cf8eed27974f2619beeec0619825573515bdf0313",
+  "s11/journey.py": "3a30c9ec99226836073fa8884da2084450b21d90c75b7a8d0ea79135dd9b0b60",
+  "s11/notes.py": "6bab29675e5795521c35cbf95d81e1467da4d71bd3b95b132e635bacc84e4fdd",
+  "s11/paths.py": "cff9146733a628d5e7cc5e4c6a595975d74aa3a952aac4825d70fc174762a9f3",
+  "s11/preflight.py": "aed6e7b510373f7d893c74d3fe2df84269a3d71949fd58f8c6be6f01135e9da1",
+  "s11/runtime.py": "9830cb5bce38d5c7666432f3797e15109072525236c7c9012c1620fd7c47866b",
+  "s11/spend.py": "43695a8d3c59e184fbc455cd63e631305ee95171a9365068603bcee49613bde9",
+  "s11/stats.py": "63cab68da5b7302347d033741d604ab188a21651f15f234a516e10098e5fe8d1",
+  "s11/timing.py": "8b33524c333f7880bd89f1a67a61f7e99e06f2233d71c00e945d1be8bd5853bb",
+  "targets.yaml": "4c71c00aa15136d9f9a952569fd8fa7c2ed3140cdfbd3d3870a58904f1143619"
+ }
+}

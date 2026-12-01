@@ -1,0 +1,21 @@
+23:41:39 up m6x-l40s-s2 on NVIDIA L40S, max 6.3 h
+up m6x-l40s-s2: pod d6f4snn0ks2gas (NVIDIA L40S, SECURE, $1.09/h), deadline 2026-11-30T05:59:43+00:00
+S11_ARMC_BASE_URL=https://d6f4snn0ks2gas-8000.proxy.runpod.net
+ready m6x-l40s-s2 at 2026-11-29T23:44:05+00:00 (attempt 9)
+without the key: HTTP 401 (expected 401)
+23:44:05 start raw load
+level 1: 8/8 ok, TTFT p50 0.3626458999933675, E2E p95 22.768987400006154, 42.8 output tok/s
+level 2: 8/8 ok, TTFT p50 0.4005879000033019, E2E p95 25.175468000001274, 75.29 output tok/s
+level 4: 16/16 ok, TTFT p50 0.5744717999914428, E2E p95 28.545212199998787, 123.49 output tok/s
+level 8: 32/32 ok, TTFT p50 0.863526399989496, E2E p95 32.27036889998999, 203.67 output tok/s
+level 16: 64/64 ok, TTFT p50 0.951147999992827, E2E p95 42.038468400001875, 316.92 output tok/s
+level 32: 128/128 ok, TTFT p50 0.9368496999959461, E2E p95 62.62442010000814, 415.71 output tok/s
+23:50:54 end raw load exit 0
+23:50:54 start live-c2-l40s-dev-1 (369 min left)
+{"command_exit": 0, "started_utc": "2026-11-29T23:51:54.833949+00:00", "ended_utc": "2026-11-29T23:56:57.383613+00:00", "waited_for_quiet_s": 60, "finished": true, "cpu_samples": 60, "cpu_pct_p50": 20.9, "cpu_pct_max": 65.6, "busy_share": 0.0, "power_events": [], "flagged": false, "flag_reasons": []}
+23:56:58 end live-c2-l40s-dev-1 exit 0
+23:56:58 DEV RULE: draft rate 85.00% (rule >= 90%): FAIL
+23:56:58 dev rule failed: reported as measured, no sealed run, no further tuning (D-021)
+down m6x-l40s-s2: estimated $0.2780
+proof 2026-11-29T23:57:02+00:00: 0 pods, 0 network volumes
+23:57:02 CHAIN EXIT 0

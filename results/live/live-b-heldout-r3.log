@@ -1,0 +1,13 @@
+  10/80 cases
+  20/80 cases
+  30/80 cases
+  40/80 cases
+  50/80 cases
+  60/80 cases
+  70/80 cases
+  80/80 cases
+wrote results\live\live-b-heldout-r3
+# Run live-b-heldout-r3
+
+> SYNTHETIC data, simulated engagement. Scripted agent, simulated member and supervisor. Arm B, ARM B (templates + exact cache) over LIVE claude-haiku-5-5, Stage 9 app path (D-005): queue, worker, rules engine, tool loop with validation, breaker on. Mode: sequential (base (sequential: about 0.02 requests in flight at the base rate, targets.yaml)). Dataset sealed/heldout.
+
