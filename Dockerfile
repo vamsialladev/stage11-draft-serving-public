@@ -17,7 +17,8 @@ COPY --from=uv /uv /uvx /bin/
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git ca-certificates \
     && rm -rf /var/lib/apt/lists/* \
-    && useradd --create-home --uid 10001 app
+    && useradd --create-home --uid 10001 app \
+    && mkdir /app && chown app:app /app
 
 WORKDIR /app
 USER app

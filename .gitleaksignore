@@ -6,3 +6,9 @@ a46e1b6f360c85eb2b28a4876a55bbeb0d132e5f:eval/stage9-pin.json:generic-api-key:14
 a46e1b6f360c85eb2b28a4876a55bbeb0d132e5f:eval/stage9-pin.json:generic-api-key:28
 a46e1b6f360c85eb2b28a4876a55bbeb0d132e5f:eval/stage9-pin.json:generic-api-key:117
 a46e1b6f360c85eb2b28a4876a55bbeb0d132e5f:eval/stage9-pin.json:generic-api-key:120
+# The same four verified false positives in this public repo's first commit: SHA-256 hashes of public Stage 9 files
+# whose paths contain "api" (recomputed and matched 2026-12-01).
+b20841181495fa3fbdfc00e8c0bc16f194388691:eval/stage9-pin.json:generic-api-key:14
+b20841181495fa3fbdfc00e8c0bc16f194388691:eval/stage9-pin.json:generic-api-key:28
+b20841181495fa3fbdfc00e8c0bc16f194388691:eval/stage9-pin.json:generic-api-key:117
+b20841181495fa3fbdfc00e8c0bc16f194388691:eval/stage9-pin.json:generic-api-key:120

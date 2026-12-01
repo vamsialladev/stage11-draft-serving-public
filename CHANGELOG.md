@@ -6,6 +6,15 @@ All notable changes to this project. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-01
+
+### Fixed
+
+- Docker: `/app` is now owned by the image's non-root user (the first build failed cloning Stage 9: permission
+  denied).
+- gitleaks: the four known false positives in `eval/stage9-pin.json` (SHA-256 hashes of public Stage 9 files) are
+  listed by exact fingerprint for this repo's first commit, as in the private repo.
+
 ## [1.0.0] - 2026-11-30
 
 The first public release: a snapshot of the private working repo, without the sealed comparison split.
@@ -38,5 +47,6 @@ The first public release: a snapshot of the private working repo, without the se
 - **M2, 2026-11-26 to 29:** arm A measured on the sealed split (D-005 to D-007, D-014).
 - **M1.5, 2026-11-25:** the sealed split (D-001 to D-004).
 
-[Unreleased]: https://github.com/vamsialladev/stage11-draft-serving-public/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/vamsialladev/stage11-draft-serving-public/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/vamsialladev/stage11-draft-serving-public/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/vamsialladev/stage11-draft-serving-public/releases/tag/v1.0.0
