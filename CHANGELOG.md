@@ -6,6 +6,17 @@ All notable changes to this project. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-01
+
+### Added
+
+- **Serving Decision Explorer** (`explorer/`): a Streamlit app over the stored results. Properties (2, 20, 100 or
+  custom), serving option and traffic pattern in; cost per case and per month, p50 / p95 draft time, case success,
+  false approvals, the 90% rule and a recommendation out, each with its source. Projections are labelled. No model
+  calls, no keys, no sealed data. Its tests trace every displayed number to a file, and CI runs them in their own job
+  with the app's own requirements. Design: `docs/explorer.md`.
+- `.streamlit/config.toml`: the site's palette; usage statistics off.
+
 ## [1.0.1] - 2026-12-01
 
 ### Fixed
@@ -47,6 +58,7 @@ The first public release: a snapshot of the private working repo, without the se
 - **M2, 2026-11-26 to 29:** arm A measured on the sealed split (D-005 to D-007, D-014).
 - **M1.5, 2026-11-25:** the sealed split (D-001 to D-004).
 
-[Unreleased]: https://github.com/vamsialladev/stage11-draft-serving-public/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/vamsialladev/stage11-draft-serving-public/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/vamsialladev/stage11-draft-serving-public/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/vamsialladev/stage11-draft-serving-public/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/vamsialladev/stage11-draft-serving-public/releases/tag/v1.0.0

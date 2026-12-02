@@ -94,6 +94,22 @@ flowchart LR
   DOWN["down: delete, ledger row, proof 0 pods / 0 volumes"]
 ```
 
+## The Serving Decision Explorer
+
+A read-only Streamlit app (`explorer/`) beside the harness, not part of the serving path. It reads the stored results
+and imports the cost model; it never runs an arm.
+
+```mermaid
+flowchart LR
+  U[Visitor's choices] --> M[explorer/model.py]
+  R[results/ summaries and the comparison file] --> F[explorer/figures.py]
+  CM[scripts/serving_cost_model.py] --> F
+  F --> M
+  M --> P[explorer/streamlit_app.py: cited lines only]
+```
+
+Every value carries its source file. Details and checks: [explorer.md](explorer.md).
+
 ## Scaling path
 
 - **The API share** is bounded by the provider's rate limits. The sweep reached 4 workers without a 429.

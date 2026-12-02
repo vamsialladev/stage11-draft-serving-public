@@ -40,6 +40,10 @@ keeps case text in-house but bills by the hour. The client needed a decision bac
 - **Arm C:** Qwen3-8B on vLLM on one RunPod GPU (`arms/c_selfhost/`), through the same app path.
 - **The harness** (`bench/`, `s11/`): every arm runs through Stage 9's app path with the circuit breaker on. Runs are
   timed per request, guarded against a busy or sleeping machine, and checked against frozen arm hashes.
+- **The Serving Decision Explorer** (`explorer/`): a small Streamlit app over the stored results. Pick a number of
+  properties, a serving option and a traffic pattern. It shows cost per case and per month, draft times, case success,
+  false approvals, the 90% quality rule and a recommendation, each with its source file one click away. Monthly costs
+  are labelled projections. It calls no model and needs no key. How it's built: [docs/explorer.md](docs/explorer.md).
 
 ## Architecture
 
@@ -127,6 +131,20 @@ docker run --rm stage11-draft-serving
 
 Live runs need an API key in `.env` (see `.env.example`) and the private sealed split; mock runs work on Stage 9's
 public splits.
+
+The Serving Decision Explorer needs only Streamlit, not Stage 9:
+
+```powershell
+py -3.12 -m venv .venv; .venv\Scripts\python -m pip install -r explorer/requirements.txt "pytest~=8.4"
+```
+
+```powershell
+.venv\Scripts\python -m streamlit run explorer/streamlit_app.py
+```
+
+```powershell
+.venv\Scripts\python -m pytest explorer/tests
+```
 
 ## Limitations and roadmap
 

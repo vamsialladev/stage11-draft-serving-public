@@ -54,6 +54,31 @@ jobs:
           name: pytest-output
           path: pytest-output.txt
 
+  explorer:
+    name: Serving Decision Explorer (Streamlit app)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: The app's own requirements (what Streamlit Community Cloud installs), plus pytest
+        run: python -m pip install --disable-pip-version-check -r explorer/requirements.txt "pytest~=8.4"
+      - name: Calculations, number tracing and the rendered page (full output kept)
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m pytest -rA -p no:cacheprovider explorer/tests 2>&1 | tee explorer-pytest-output.txt
+      - name: pip-audit of the app's requirements
+        run: pipx run pip-audit==2.10.1 -r explorer/requirements.txt
+      - name: Keep the full test output
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: explorer-pytest-output
+          path: explorer-pytest-output.txt
+
   secrets:
     name: Secret scan of the full history
     runs-on: ubuntu-24.04
