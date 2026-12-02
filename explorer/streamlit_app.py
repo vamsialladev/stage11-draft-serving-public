@@ -39,6 +39,13 @@ DOCS = {
 TAG = {"measured": "Measured", "projection": "Projection", "assumption": "Assumption", "not measured": "Not measured"}
 
 st.set_page_config(page_title="Serving Decision Explorer · Stage 11", page_icon="⚖️", layout="wide")
+# Long values (a count "in each of three runs", a rate with its count) wrap instead of ending in an ellipsis.
+METRIC_WRAP = (
+    "<style>[data-testid='stMetricValue'], [data-testid='stMetricValue'] * "
+    "{white-space: normal !important; overflow-wrap: anywhere; overflow: visible !important; "
+    "text-overflow: clip !important;}</style>"
+)
+st.markdown(METRIC_WRAP, unsafe_allow_html=True)
 
 
 def sources(line: Line) -> str:
