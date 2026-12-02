@@ -6,6 +6,11 @@ All notable changes to this project. Format: [Keep a Changelog](https://keepacha
 
 ## [Unreleased]
 
+### Added
+
+- The Serving Decision Explorer is live on Streamlit Community Cloud
+  (<https://stage11-serving-explorer.streamlit.app/>); README and `docs/explorer.md` link it.
+
 ## [1.1.0] - 2026-12-01
 
 ### Added

@@ -3,6 +3,10 @@
 A small Streamlit app over Stage 11's stored results. Simulated engagement, synthetic data. It calls no model, reads
 no key, sends nothing anywhere and has no analytics.
 
+Live on Streamlit Community Cloud: <https://stage11-serving-explorer.streamlit.app/> (repository `main`, main file
+`explorer/streamlit_app.py`, Python 3.12, no secrets). It sleeps when idle and takes about 30 seconds to wake.
+Community Cloud's own page around the app is the host's, not this repo's.
+
 ## What it shows
 
 | Input | Choices |
