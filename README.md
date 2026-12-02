@@ -14,6 +14,11 @@ quality rule on two GPUs.
 > snapshot.
 
 <!-- DEMO-VIDEO -->
+<!-- AI-NARRATED-DEMO:START -->
+<a href="https://vamsialla.com/projects/support-draft-serving.html#demo"><img src="docs/video/demo-ai-voice.jpg" alt="Demo video, AI-narrated: the Stage 11 case study's results, the self-hosted model's failed quality rule, the live Serving Decision Explorer with a cited source, one L40S projected at over a thousand times the API's cost per case, and the spend table" width="720"></a>
+
+**Demo video (2:05, AI-narrated):** [watch it with sound on vamsialla.com](https://vamsialla.com/projects/support-draft-serving.html#demo) (GitHub can't play MP4 files from a repo) · [download the MP4](docs/video/demo-ai-voice.mp4) · captions burned in ([text](docs/video/demo-ai-voice.srt)). The narrator is an AI voice (Kokoro); my own-voice version will replace it.
+<!-- AI-NARRATED-DEMO:END -->
 
 **Try it live:** [Serving Decision Explorer](https://stage11-serving-explorer.streamlit.app/), the stored results as a
 small app: pick a fleet size, a serving option and a traffic pattern; every number shows its source file. Free

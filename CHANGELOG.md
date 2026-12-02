@@ -10,6 +10,14 @@ All notable changes to this project. Format: [Keep a Changelog](https://keepacha
 
 - The Serving Decision Explorer is live on Streamlit Community Cloud
   (<https://stage11-serving-explorer.streamlit.app/>); README and `docs/explorer.md` link it.
+- A 2:05 AI-narrated demo video (`docs/video/demo-ai-voice.mp4`, captions `.srt`, poster `.jpg`), recorded with
+  Playwright from the case study and the live explorer; README poster under the demo slot; `docs/VIDEO_SCRIPT.md`
+  rewritten as the shot list, tested inputs, number sources and the exact narration.
+
+### Fixed
+
+- Explorer: long metric values ("78/80 in each of 3 runs", "95.8% (230/240): meets it") wrap instead of ending in an
+  ellipsis that hid the count.
 
 ## [1.1.0] - 2026-12-01
 
