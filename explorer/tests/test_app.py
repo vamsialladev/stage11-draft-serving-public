@@ -84,3 +84,9 @@ def test_the_how_we_measured_panel_links_the_case_study_and_decisions() -> None:
     text = " ".join(m.value for m in run().markdown)
     assert "https://vamsialla.com/projects/support-draft-serving.html" in text
     assert "docs/decisions.md" in text and "docs/m5-arm-b-report.md" in text
+
+
+def test_long_metric_values_wrap_instead_of_being_cut_off() -> None:
+    """A value like "78/80 in each of 3 runs" must show in full, not end in an ellipsis that hides the count."""
+    styles = [m.value for m in run().markdown if "stMetricValue" in m.value]
+    assert styles and "white-space: normal" in styles[0] and "text-overflow: clip" in styles[0]
