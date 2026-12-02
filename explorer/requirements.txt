@@ -1,0 +1,3 @@
+# Serving Decision Explorer (Streamlit Community Cloud installs this file: it sits beside the entrypoint).
+# Light on purpose: the explorer reads stored results and imports only the standard library besides Streamlit.
+streamlit~=1.68.0
