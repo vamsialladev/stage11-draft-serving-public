@@ -1,40 +1,65 @@
-# Video script: Stage 11, self-host or API? (about 2:30)
+# Video script: Stage 11, self-host or API? (about 2:00)
 
 > Conversational, first person, plain words. Simulated engagement, synthetic data; say it on screen and out loud. If
-> an AI voice narrates, the video is labelled "AI-narrated" (portfolio rule). My own recording replaces it when I make
-> one. Every command below was run and its output matches what's said (`docs/verification-log.md`).
+> an AI voice narrates, the video is labelled "AI-narrated" on the title card and in a corner label throughout (portfolio rule). My own
+> recording replaces it when I make one. Every number said is on screen or in the file named below.
+
+Recorded from the case study (https://vamsialla.com/projects/support-draft-serving.html) and the live Serving
+Decision Explorer (https://stage11-serving-explorer.streamlit.app). No model is called; the explorer reads stored
+results only.
 
 ## Shot list
 
 | Time | On screen | What I say |
 |---|---|---|
-| 0:00–0:15 | Case study page, title and lede | "A support team drafts replies to 'my points are missing' cases with an AI step. The question this time wasn't whether it works. It was how to serve it: an API, rules and templates, or a model on our own GPU. It's a simulated hotel group, and all the data is synthetic." |
-| 0:15–0:35 | README, "At a glance" | "I measured three ways on the same 80 sealed cases, three runs each. Rules for what counts as a pass were written down before any result. That matters later." |
-| 0:35–1:00 | `docs/m5-arm-b-report.md`, the first table | "The winner is a mix. A router sends routine cases to a template filled from the rules engine's own answer, with no model at all, and everything else to the API. Same quality as the API alone: 78 out of 80, every run, no false approvals. About a third of the cost. And most guests wait about a second instead of ten." |
-| 1:00–1:25 | `docs/m6x-faster-gpu-report.md`, "The verdict" and DV-008 | "Self-hosting failed. Qwen3-8B on an L4 drafted 16 of 20, and the rule was 18. So I tried a faster GPU, an L40S. Speed was fixed; quality wasn't. And on both cards it made the same mistake: a member said 'sometime in October', two stays matched, and instead of asking which one, it credited both." |
-| 1:25–1:50 | Terminal: the cost model command and its break-even table | "Even if it had passed, the money doesn't work. A GPU bills by the hour; this workload is small and peaky. At two properties one L40S costs over a thousand times the API per case. That's a projection, and the assumptions are printed under the table." |
-| 1:50–2:10 | `docs/m5-arm-b-report.md`, "Rule v3" table | "The template route had its own gap. When a guest asked about a colleague's points, the reply just ignored the question. Now it says, politely, that we can only discuss your own account. I wrote that rule down first, tested it on public data, then had one second look at the sealed cases. Seven of seven declined, quality unchanged." |
-| 2:10–2:25 | Terminal: `python -I scripts/check_no_sealed.py .` → clean | "This repo is a public snapshot. The sealed cases stay private, and CI fails if any of them ever shows up here." |
-| 2:25–2:35 | `docs/spend.md`, the caps table | "Total spend for all of it: under five dollars against a sixty-dollar cap. Links are below." |
+| 0:00–0:03 | Title card: "Support Draft Serving", "AI-narrated" | (no voice) |
+| 0:03–0:23 | Case study, title and lede | "A loyalty support team gets 'my points are missing' cases, and an AI step drafts each reply. The question was how to serve it: an API, templates plus the API, or a model on our own GPU. It's a simulated hotel group, and all the data's made up." |
+| 0:23–0:40 | Case study, 02, the results table | "I measured them on the same eighty sealed cases, three runs each, with the pass rules written down first. Templates plus the API matched the API alone: seventy-eight of eighty, no false approvals, at about a third of the cost." |
+| 0:40–1:00 | Case study, arm C rows, then 03, the safety finding | "The self-hosted model never got that far. It had to draft eighteen of twenty dev cases. It drafted sixteen, and seventeen on a faster GPU. On both, it made the same mistake: two stays matched 'sometime in October', and it credited both." |
+| 1:00–1:05 | The explorer loads | "So I built a small app over the stored results." |
+| 1:05–1:15 | Explorer: 2 properties, templates + API, steady | "Pick a fleet size, a serving option and a traffic pattern. Templates plus the API: a draft in about a second, for well under a tenth of a cent." |
+| 1:15–1:21 | The first Source button, open | "Every number has a source. Click it, and it names the results file and the field." |
+| 1:21–1:38 | One L40S, around the clock | "Now one L40S, on around the clock, at two properties. About eight hundred dollars a month, over a thousand times the API's cost per case. That's a projection, and it's labelled. And it fails the ninety percent rule." |
+| 1:38–1:47 | Bursts: draft times say "not measured" | "Under bursts, its times say 'not measured', because it only ever ran one case at a time. A gap beats a guess." |
+| 1:47–1:53 | "How we measured this", open | "This panel says how it was measured, and links every decision record." |
+| 1:53–2:00 | Case study, 07, the spend table | "All of it cost under five dollars, against a sixty-dollar cap, my own mistakes included." |
+| 2:00–2:07 | The public address loading, then the app | "The explorer's live, with no sign-in. The link's below, and so is the code." |
+
+Times are approximate; the recording sets each step to its narration.
 
 ## Tested inputs
 
-```powershell
-vendor/stage9/.venv/Scripts/python.exe scripts/serving_cost_model.py --scenarios --gpu L4=0.69:live-c2-dev-1:m6-c2-raw-1 --gpu L40S=1.09:live-c2-l40s-dev-1:m6x-c2-l40s-raw-2
-```
-
-```powershell
-vendor/stage9/.venv/Scripts/python.exe -I scripts/check_no_sealed.py .
-```
-
-Expected: the cost tables of `results/local/cost-model-2026-11-30.md`; then `check_no_sealed: clean (no sealed
-sentence, label file or private seed)`.
+In the explorer: Properties **2**; Serving option **Templates + API**, then **Self-hosted Qwen3-8B, one L40S GPU**;
+GPU switched on **Around the clock**; Traffic pattern **Steady**, then **Bursts: a peak-day burst, one worker**.
+Expected on screen: templates + API $0.00056 per case and 1.05 s p50; one L40S around the clock $2.49 per case,
+$795.70 a month (1,407× the API), 17/20 case success on dev cases, 85% (17/20): fail; under bursts, "not measured".
 
 ## Numbers said out loud, and where they come from
 
-- 78/80, 0 false approvals, about a third of the cost, about 1 s against 10 s: `docs/m5-arm-b-report.md`.
-- 16 of 20 (L4), the L40S result, the October false approval: `docs/m6-arm-c-report.md`,
-  `docs/m6x-faster-gpu-report.md`. The rule was a draft rate of at least 90% (18 of 20).
-- Over a thousand times the API per case at two properties (1,407× always-on): `results/local/cost-model-2026-11-30.md`.
-- 7 of 7 declined: `docs/m5-arm-b-report.md`, "Rule v3".
+- Eighty sealed cases, three runs, 78/80, no false approvals, about a third of the cost ($0.00056 against $0.00177),
+  about a second (1.05 s p50): `docs/m5-arm-b-report.md`, `results/compare/a-vs-b-heldout.json`.
+- Eighteen of twenty (the 90% rule), sixteen on the L4, seventeen on the L40S, the October false approval on both:
+  `docs/m6-arm-c-report.md`, `docs/m6x-faster-gpu-report.md`, `docs/decisions.md` (D-019, D-021, D-024).
+- About eight hundred dollars a month, over a thousand times the API per case ($795.70, 1,407×):
+  `scripts/serving_cost_model.py` (a projection; the explorer imports it).
+- "Not measured" under bursts: arm C was only run one case at a time (`docs/explorer.md`, "Where each number comes
+  from").
 - Under five dollars of sixty: `docs/spend.md` ($4.89 total).
+
+## AI narration (used in docs/video/demo-ai-voice.mp4)
+
+Until I record my own voice, the demo video (2:05) is narrated by an AI voice (Kokoro `af_heart`, local) and labelled "AI-narrated" on screen and here. It was recorded from the case study (local preview of the published version) and the live Serving Decision Explorer with Playwright; the captions are the narration, timed to the voice. `/` marks a pause.
+
+| Step | Narration |
+|---|---|
+| intro | A loyalty support team gets 'my points are missing' cases, / and an AI step drafts each reply. / The question was how to serve it: / an API, templates plus the API, or a model on our own GPU. / It's a simulated hotel group, and all the data's made up. |
+| results | I measured them on the same eighty sealed cases, three runs each, / with the pass rules written down first. / Templates plus the API matched the API alone: / seventy-eight of eighty, no false approvals, / at about a third of the cost. |
+| selfhost | The self-hosted model never got that far. / It had to draft eighteen of twenty dev cases. It drafted sixteen, / and seventeen on a faster GPU. / On both, it made the same mistake: / two stays matched 'sometime in October', and it credited both. |
+| app | So I built a small app over the stored results. |
+| explorer | Pick a fleet size, a serving option and a traffic pattern. / Templates plus the API: a draft in about a second, / for well under a tenth of a cent. |
+| source | Every number has a source. / Click it, and it names the results file and the field. |
+| gpu | Now one L40S, on around the clock, at two properties. / About eight hundred dollars a month, / over a thousand times the API's cost per case. / That's a projection, and it's labelled. / And it fails the ninety percent rule. |
+| burst | Under bursts, its times say 'not measured', / because it only ever ran one case at a time. / A gap beats a guess. |
+| method | This panel says how it was measured, / and links every decision record. |
+| spend | All of it cost under five dollars, against a sixty-dollar cap, / my own mistakes included. |
+| live | The explorer's live, with no sign-in. / The link's below, and so is the code. |

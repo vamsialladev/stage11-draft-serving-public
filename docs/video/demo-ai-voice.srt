@@ -1,0 +1,143 @@
+1
+00:00:03,000 --> 00:00:06,712
+A loyalty support team gets 'my points are missing' cases,
+
+2
+00:00:07,562 --> 00:00:09,930
+and an AI step drafts each reply.
+
+3
+00:00:10,780 --> 00:00:12,657
+The question was how to serve it:
+
+4
+00:00:13,507 --> 00:00:18,606
+an API, templates plus the API, or a model on our own GPU.
+
+5
+00:00:19,456 --> 00:00:22,848
+It's a simulated hotel group, and all the data's made up.
+
+6
+00:00:23,468 --> 00:00:27,308
+I measured them on the same eighty sealed cases, three runs each,
+
+7
+00:00:28,158 --> 00:00:30,270
+with the pass rules written down first.
+
+8
+00:00:31,120 --> 00:00:34,213
+Templates plus the API matched the API alone:
+
+9
+00:00:35,063 --> 00:00:37,645
+seventy-eight of eighty, no false approvals,
+
+10
+00:00:38,495 --> 00:00:40,095
+at about a third of the cost.
+
+11
+00:00:40,718 --> 00:00:43,385
+The self-hosted model never got that far.
+
+12
+00:00:44,235 --> 00:00:46,944
+It had to draft eighteen of twenty dev cases.
+
+13
+00:00:47,794 --> 00:00:49,138
+It drafted sixteen,
+
+14
+00:00:49,988 --> 00:00:52,356
+and seventeen on a faster GPU.
+
+15
+00:00:53,206 --> 00:00:55,233
+On both, it made the same mistake:
+
+16
+00:00:56,083 --> 00:00:59,667
+two stays matched 'sometime in October', and it credited both.
+
+17
+00:01:00,681 --> 00:01:03,220
+So I built a small app over the stored results.
+
+18
+00:01:03,838 --> 00:01:07,187
+Pick a fleet size, a serving option and a traffic pattern.
+
+19
+00:01:08,037 --> 00:01:11,323
+Templates plus the API: a draft in about a second,
+
+20
+00:01:12,173 --> 00:01:13,901
+for well under a tenth of a cent.
+
+21
+00:01:14,509 --> 00:01:16,066
+Every number has a source.
+
+22
+00:01:16,916 --> 00:01:19,796
+Click it, and it names the results file and the field.
+
+23
+00:01:20,416 --> 00:01:24,000
+Now one L40S, on around the clock, at two properties.
+
+24
+00:01:24,850 --> 00:01:26,770
+About eight hundred dollars a month,
+
+25
+00:01:27,620 --> 00:01:30,692
+over a thousand times the API's cost per case.
+
+26
+00:01:31,542 --> 00:01:33,654
+That's a projection, and it's labelled.
+
+27
+00:01:34,504 --> 00:01:36,488
+And it fails the ninety percent rule.
+
+28
+00:01:37,103 --> 00:01:39,471
+Under bursts, its times say 'not measured',
+
+29
+00:01:40,321 --> 00:01:42,924
+because it only ever ran one case at a time.
+
+30
+00:01:43,774 --> 00:01:45,075
+A gap beats a guess.
+
+31
+00:01:45,681 --> 00:01:47,558
+This panel says how it was measured,
+
+32
+00:01:48,408 --> 00:01:50,307
+and links every decision record.
+
+33
+00:01:50,916 --> 00:01:54,692
+All of it cost under five dollars, against a sixty-dollar cap,
+
+34
+00:01:55,542 --> 00:01:57,206
+my own mistakes included.
+
+35
+00:02:00,322 --> 00:02:02,626
+The explorer's live, with no sign-in.
+
+36
+00:02:03,476 --> 00:02:05,481
+The link's below, and so is the code.
