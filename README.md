@@ -15,6 +15,10 @@ quality rule on two GPUs.
 
 <!-- DEMO-VIDEO -->
 
+**Try it live:** [Serving Decision Explorer](https://stage11-serving-explorer.streamlit.app/), the stored results as a
+small app: pick a fleet size, a serving option and a traffic pattern; every number shows its source file. Free
+hosting: it may take about 30 seconds to wake.
+
 ## At a glance
 
 | | |
@@ -43,7 +47,9 @@ keeps case text in-house but bills by the hour. The client needed a decision bac
 - **The Serving Decision Explorer** (`explorer/`): a small Streamlit app over the stored results. Pick a number of
   properties, a serving option and a traffic pattern. It shows cost per case and per month, draft times, case success,
   false approvals, the 90% quality rule and a recommendation, each with its source file one click away. Monthly costs
-  are labelled projections. It calls no model and needs no key. How it's built: [docs/explorer.md](docs/explorer.md).
+  are labelled projections. It calls no model and needs no key. Live at
+  [stage11-serving-explorer.streamlit.app](https://stage11-serving-explorer.streamlit.app/). How it's built:
+  [docs/explorer.md](docs/explorer.md).
 
 ## Architecture
 
