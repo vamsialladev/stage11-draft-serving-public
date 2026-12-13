@@ -90,8 +90,9 @@ session: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Every choice: [docs/decis
   never claimed instead of asking which one.
 - **Neither arm meets the 6 s p95 target.** The slow tail is the API share.
 
-**Business value (projection, not a result):** at this workload's volume, one self-hosted L40S would cost 12× to
-1,407× the API per case (`scripts/serving_cost_model.py --scenarios`). Arm B cuts the API bill by about two thirds.
+**Business value (projection, not a result):** at this workload's volume, one self-hosted L40S would cost 23× to
+1,407× the API per case with sequential capacity, or 12× at 100 properties in the saturated best case
+(`scripts/serving_cost_model.py --scenarios`; table in `docs/m6x-faster-gpu-report.md`). Arm B cuts the API bill by about two thirds.
 For 2 properties that's under a dollar a month, but the rate scales with volume. A pilot would measure cost per
 correct draft and the share of drafts staff send unedited.
 
